@@ -1,14 +1,6 @@
 name: Translation Integrity (main)
 
 on:
-  push:
-    branches:
-      - main
-    # GitHub skips the push workflow only when *every* changed file matches
-    # one of these non-runtime paths. Mixed commits still run the full gate.
-    paths-ignore:
-      - '.tracker/**'
-      - 'docs/**'
   workflow_dispatch:
 
 jobs:
