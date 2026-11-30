@@ -1,0 +1,83 @@
+name: Translation Integrity (main)
+
+on:
+  push:
+    branches:
+      - main
+    # GitHub skips the push workflow only when *every* changed file matches
+    # one of these non-runtime paths. Mixed commits still run the full gate.
+    paths-ignore:
+      - '.tracker/**'
+      - 'docs/**'
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: [self-hosted, legion]
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify translation artifacts
+        run: pnpm translations:check
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Product localization tests
+        run: pnpm test lib/products.test.ts
+
+      - name: Build application
+        run: pnpm exec next build
+
+  verify-fallback:
+    name: Hosted verification fallback
+    needs: verify
+    if: ${{ failure() && needs.verify.result == 'failure' }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify translation artifacts
+        run: pnpm translations:check
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Product localization tests
+        run: pnpm test lib/products.test.ts
+
+      - name: Build application
+        run: pnpm exec next build
