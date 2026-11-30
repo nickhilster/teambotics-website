@@ -11,6 +11,9 @@ jobs:
     name: Windows verification (pilot)
     runs-on: [self-hosted, legion-win]
     timeout-minutes: 30
+    defaults:
+      run:
+        shell: cmd
 
     steps:
       - name: Checkout
