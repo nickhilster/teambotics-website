@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - runner/legion-teambotics-pilot
     # GitHub skips the push workflow only when *every* changed file matches
     # one of these non-runtime paths. Mixed commits still run the full gate.
     paths-ignore:
