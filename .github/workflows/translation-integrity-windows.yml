@@ -3,7 +3,7 @@ name: Translation Integrity (Windows pilot)
 on:
   push:
     branches:
-      - runner/legion-win-teambotics-pilot
+      - main
   workflow_dispatch:
 
 jobs:
