@@ -4,14 +4,6 @@ name: Translation Integrity
 # because a pull request only changed documentation or tracker files.
 on:
   pull_request:
-  push:
-    branches:
-      - main
-    # GitHub skips the push workflow only when *every* changed file matches
-    # one of these non-runtime paths. Mixed commits still run the full gate.
-    paths-ignore:
-      - '.tracker/**'
-      - 'docs/**'
 
 # Cancel superseded PR runs; never cancel main-branch verification.
 concurrency:
