@@ -22,20 +22,28 @@ export interface C22Entry {
 }
 
 export const c22Status = {
-  headline: "Not law yet — Senate committee report presented, with amendments",
-  body: "Bill C-22 has passed the House of Commons and second reading in the Senate. On November 26, the Standing Senate Committee on National Security, Defence and Veterans Affairs presented its report in the Senate, reporting the bill with amendments; LEGISinfo now lists the bill as at report stage in the Senate, with third reading not yet reached. The Senate must still consider the report and hold its final vote, and because the Senate changed the bill, it will then return to the House of Commons for the government to respond to those amendments. Until both chambers agree on the exact same text and the bill receives Royal Assent, none of it is in force — nothing in this bill is the law today.",
-  lastChecked: "November 27, 2026",
+  headline: "Not law yet — Senate adopts committee report, bill at third reading",
+  body: "Bill C-22 has passed the House of Commons and second reading in the Senate. On December 1, the Senate adopted the report of the Standing Senate Committee on National Security, Defence and Veterans Affairs, which reported the bill with amendments; LEGISinfo now lists the bill as at third reading in the Senate. The Senate must still hold its third-reading (final) vote, and because the Senate changed the bill, it will then return to the House of Commons for the government to respond to those amendments. Until both chambers agree on the exact same text and the bill receives Royal Assent, none of it is in force — nothing in this bill is the law today.",
+  lastChecked: "December 2, 2026",
   sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
   sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
 };
 
 export const c22NextSteps: string[] = [
-  "The Senate considers the committee's report at report stage and holds its third-reading (final) vote on the amended bill.",
+  "The Senate holds its third-reading (final) vote on the amended bill.",
   "The bill returns to the House of Commons, where the government responds to the Senate's amendments — the House has to agree to the exact same text.",
   "The bill receives Royal Assent and becomes law. Part 1 would then take effect 180 days later.",
 ];
 
 export const c22Entries: C22Entry[] = [
+  {
+    date: "2026-12-01",
+    dateLabel: "December 1, 2026",
+    title: "Senate adopts committee report — bill moves to third reading",
+    body: "The Senate adopted the ninth report of the Standing Senate Committee on National Security, Defence and Veterans Affairs on December 1, on division. The report covers Bill C-22 with amendments and observations. Committee chair Senator Marty Deacon told the Senate the committee heard from over 50 witnesses over 11 hours of hearings, received over 80 written briefs, and debated 21 amendments in clause-by-clause review, approving 11. The bill's sponsor then tried to move straight to third reading the same day, but leave was not granted, so the bill, as amended, was placed on the Orders of the Day for third reading at the next sitting of the Senate. LEGISinfo now lists the bill as at third reading in the Senate. The Senate has not yet held its final vote, and the bill is not law — because the Senate changed it, it will still have to return to the House of Commons.",
+    sourceLabel: "Senate of Canada — Debates, Issue 108 (Dec 1, 2026)",
+    sourceUrl: "https://sencanada.ca/en/content/sen/chamber/451/debates/108db_2026-12-01-e",
+  },
   {
     date: "2026-11-26",
     dateLabel: "November 26, 2026",
