@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-08-17T00:00:00.000Z",
-  "sourcePostCount": 21,
+  "generatedAt": "2026-12-01T22:46:00-05:00",
+  "sourcePostCount": 22,
   "sourcePostSlugs": [
+    "not-yet",
     "chatbots-should-ask-better-questions",
     "software-should-give-your-team-more-time-with-people",
     "context-recovery-agentic-work",
@@ -33,7 +34,8 @@
     "Default to structured outputs, tool use, and multi-step orchestration over a single freeform chat box when the task has more than one step.",
     "Don't assume users are already AI-literate. Pair new AI capability with in-context guidance on how to use it well.",
     "Flag regulatory or compliance-sensitive surfaces explicitly. Don't treat every environment as equally low-risk.",
-    "If a suggestion would remove a human review or escalation path, say so explicitly and justify why."
+    "If a suggestion would remove a human review or escalation path, say so explicitly and justify why.",
+    "Do not rely on today's model shortcomings to prevent tomorrow's abuse. Design for credible synthetic impersonation, preserve privacy and anonymity, and provide practical verification, reporting and recovery paths."
   ],
   "items": [
     {
@@ -70,7 +72,8 @@
       "agentGuidance": "For any feature that touches user data or produces a consequential output, specify who can access it, how a human can trace a decision back to its source, and who is accountable if it's wrong.",
       "evidencePostSlugs": [
         "trust-architecture-enterprise-ai-adoption",
-        "training-exclusion-is-not-data-protection"
+        "training-exclusion-is-not-data-protection",
+        "not-yet"
       ]
     },
     {
@@ -92,7 +95,10 @@
       "principle": "Communicating precisely with AI systems is now an operational skill for the whole team, not a specialist trick, and it has to be taught inside real work, not a generic course.",
       "description": "Adoption programs fail more often on training than on technology. Role-agnostic courses don't transfer; workflow-integrated, personalized learning does.",
       "agentGuidance": "Don't assume the end user is AI-literate. Pair any new AI-facing capability with in-context guidance, examples, or defaults that work without prompting expertise.",
-      "evidencePostSlugs": ["prompt-engineering-operational-skill", "ai-adoption-personalized-learning"]
+      "evidencePostSlugs": [
+        "prompt-engineering-operational-skill",
+        "ai-adoption-personalized-learning"
+      ]
     },
     {
       "slug": "build-real-systems-not-chat-theatre",
@@ -113,7 +119,10 @@
       "principle": "In any service the AI touches, empathy comes before judgment, and the goal is to operationalize access, not automate for its own sake.",
       "description": "For people navigating care, benefits, or support systems, the hardest part usually isn't the paperwork, it's not knowing where to start or feeling like a burden for asking. AI should reduce that friction, not add another layer of it.",
       "agentGuidance": "For any feature touching a vulnerable or first-time user, evaluate it by whether it reduces confusion and shame, not only by whether it completes the task.",
-      "evidencePostSlugs": ["ai-should-not-replace-care", "chatbots-should-ask-better-questions"]
+      "evidencePostSlugs": [
+        "ai-should-not-replace-care",
+        "chatbots-should-ask-better-questions"
+      ]
     },
     {
       "slug": "honor-what-you-inherit",
@@ -121,7 +130,19 @@
       "principle": "The tools we build with were handed down by people who came before us, so we maintain, document, and hand off work as carefully as we build it.",
       "description": "Open-source software runs on inheritance. Treating documentation, commit history, and code as a courtesy to future maintainers — including other AI agents — is part of doing the work well, not an afterthought.",
       "agentGuidance": "Leave the codebase and its docs clearer than you found them. Write for the next agent or engineer who has none of your current context.",
-      "evidencePostSlugs": ["git-branches-and-the-things-we-leave-behind"]
+      "evidencePostSlugs": [
+        "git-branches-and-the-things-we-leave-behind"
+      ]
+    },
+    {
+      "slug": "safety-must-outlast-technological-limitations",
+      "title": "Safety Must Outlast Technological Limitations",
+      "principle": "Technological progress must not come at the expense of human trust. Safety must remain effective even when synthetic content becomes indistinguishable from authentic content.",
+      "description": "Visual and behavioural imperfections are temporary clues, not durable safeguards. Protect people through verifiable provenance, meaningful operator and platform accountability, accessible remedies and proportionate safeguards that preserve privacy, legitimate anonymity and creative expression. The burden of industrial-scale exploitation must not fall on individual citizens alone.",
+      "agentGuidance": "Evaluate misuse against the capabilities a system may acquire, not just its present limitations. Design verification, consent, reporting, recovery and accountability into consequential workflows without requiring indiscriminate identity disclosure.",
+      "evidencePostSlugs": [
+        "not-yet"
+      ]
     }
   ]
 }
