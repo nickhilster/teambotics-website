@@ -22,9 +22,9 @@ export interface C22Entry {
 }
 
 export const c22Status = {
-  headline: "Not law yet — Senate adopts committee report, bill at third reading",
-  body: "Bill C-22 has passed the House of Commons and second reading in the Senate. On December 1, the Senate adopted the report of the Standing Senate Committee on National Security, Defence and Veterans Affairs, which reported the bill with amendments; LEGISinfo now lists the bill as at third reading in the Senate. The Senate must still hold its third-reading (final) vote, and because the Senate changed the bill, it will then return to the House of Commons for the government to respond to those amendments. Until both chambers agree on the exact same text and the bill receives Royal Assent, none of it is in force — nothing in this bill is the law today.",
-  lastChecked: "December 2, 2026",
+  headline: "Not law yet — Senate third-reading debate under way, debate adjourned",
+  body: "Bill C-22 has passed the House of Commons and second reading in the Senate. On December 1, the Senate adopted the report of the Standing Senate Committee on National Security, Defence and Veterans Affairs, which reported the bill with amendments. On December 2, the Senate began third-reading debate: a proposed amendment to stop regulations from requiring core providers to retain metadata they do not otherwise collect was defeated, and debate was then adjourned. LEGISinfo lists the bill as at third reading in the Senate. The Senate must still hold its third-reading (final) vote, and because the Senate changed the bill, it will then return to the House of Commons for the government to respond to those amendments. Until both chambers agree on the exact same text and the bill receives Royal Assent, none of it is in force — nothing in this bill is the law today.",
+  lastChecked: "December 3, 2026",
   sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
   sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
 };
@@ -36,6 +36,14 @@ export const c22NextSteps: string[] = [
 ];
 
 export const c22Entries: C22Entry[] = [
+  {
+    date: "2026-12-02",
+    dateLabel: "December 2, 2026",
+    title: "Senate opens third-reading debate — metadata-retention amendment defeated, debate adjourned",
+    body: "Third-reading debate on Bill C-22 began in the Senate on December 2, with the bill's sponsor, Senator Baltej S. Dhillon, moving third reading of the bill as amended. Senator Colin Deacon (Nova Scotia) then proposed an amendment to clause 41 that would have stated, for greater certainty, that the regulation-making power does not authorize regulations requiring core providers to retain metadata that they do not otherwise collect. Senator Paula Simons spoke in support. A subamendment from Senator Flordeliz (Gigi) Osler, which would have added the words 'have in their holdings or' to that proposal, was negatived on division. The Deacon amendment itself was then negatived on a recorded division: 32 yeas, 38 nays and 4 abstentions. Debate on third reading continued and was then adjourned on the motion of Senator Martin. LEGISinfo still lists the bill as at third reading in the Senate — the Senate has not yet held its final vote, and the bill is not law.",
+    sourceLabel: "Senate of Canada — Debates, Issue 109 (Dec 2, 2026)",
+    sourceUrl: "https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e",
+  },
   {
     date: "2026-12-01",
     dateLabel: "December 1, 2026",
