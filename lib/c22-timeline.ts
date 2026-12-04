@@ -22,20 +22,27 @@ export interface C22Entry {
 }
 
 export const c22Status = {
-  headline: "Not law yet — Senate third-reading debate under way, debate adjourned",
-  body: "Bill C-22 has passed the House of Commons and second reading in the Senate. On December 1, the Senate adopted the report of the Standing Senate Committee on National Security, Defence and Veterans Affairs, which reported the bill with amendments. On December 2, the Senate began third-reading debate: a proposed amendment to stop regulations from requiring core providers to retain metadata they do not otherwise collect was defeated, and debate was then adjourned. LEGISinfo lists the bill as at third reading in the Senate. The Senate must still hold its third-reading (final) vote, and because the Senate changed the bill, it will then return to the House of Commons for the government to respond to those amendments. Until both chambers agree on the exact same text and the bill receives Royal Assent, none of it is in force — nothing in this bill is the law today.",
-  lastChecked: "December 3, 2026",
+  headline: "Not law yet — Senate passes the bill, it now returns to the House of Commons",
+  body: "Bill C-22 has passed the House of Commons and, on December 3, passed third reading in the Senate as amended. LEGISinfo records third reading in the Senate on December 3 and a message sent to the House of Commons the same day. Because the Senate changed the bill, the House must now consider the Senate's amendments and agree to the exact same text before the bill can receive Royal Assent. Until both chambers agree and Royal Assent is given, none of it is in force — nothing in this bill is the law today.",
+  lastChecked: "December 4, 2026",
   sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
   sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
 };
 
 export const c22NextSteps: string[] = [
-  "The Senate holds its third-reading (final) vote on the amended bill.",
-  "The bill returns to the House of Commons, where the government responds to the Senate's amendments — the House has to agree to the exact same text.",
+  "The House of Commons considers the Senate's amendments — the House has to agree to the exact same text, or send the bill back with its own response.",
   "The bill receives Royal Assent and becomes law. Part 1 would then take effect 180 days later.",
 ];
 
 export const c22Entries: C22Entry[] = [
+  {
+    date: "2026-12-03",
+    dateLabel: "December 3, 2026",
+    title: "Senate passes the bill at third reading — it returns to the House of Commons",
+    body: "The Senate passed Bill C-22 at third reading on December 3, as amended, on a recorded division: 58 yeas, 6 nays and 3 abstentions. Before that final vote, senators defeated a further amendment from Senator Yuen Pau Woo that would have barred any obligation requiring a provider to decrypt encrypted information or to circumvent, remove or reduce the effectiveness of any electronic protection, including end-to-end encryption — that amendment was negatived 13 yeas, 49 nays and 7 abstentions. LEGISinfo records third reading in the Senate on December 3 and a message sent to the House of Commons the same day. Because the Senate changed the bill, the House must now consider those amendments. The bill is not law and has not received Royal Assent.",
+    sourceLabel: "Senate of Canada — Debates, Issue 110 (Dec 3, 2026)",
+    sourceUrl: "https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e",
+  },
   {
     date: "2026-12-02",
     dateLabel: "December 2, 2026",
