@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>What If — The Production Story</title>
+<meta name="description" content="A 49-second concept spot for Deloitte's AI Institute — 139 published use cases, retold as the questions they install. The film, and the record of how it was made." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --black:#000000;
+    --white:#FFFFFF;
+    --grey:#D0D0CE;
+    --green:#86BC25;
+    --grey-dim:rgba(208,208,206,.72);
+    --grey-faint:rgba(208,208,206,.48);
+    --line:rgba(208,208,206,.18);
+    --panel:#0a0a0a;
+    --pad:clamp(24px,5vw,36px);
+  }
+  *{box-sizing:border-box}
+  html{overflow-x:clip;scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--black);color:var(--white);
+    font-family:"Open Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.65;
+    overflow-x:clip;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--green);color:#000}
+  a{color:var(--white)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
+
+  .wrap{max-width:940px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;padding:64px 0 0;overflow:clip}
+  .orb{
+    position:absolute;top:-70px;right:-110px;width:420px;height:420px;border-radius:50%;
+    pointer-events:none;opacity:.55;
+    background:
+      radial-gradient(circle at 50% 50%, rgba(134,188,37,.20) 0 18%, transparent 42%),
+      radial-gradient(circle at 38% 34%, rgba(0,169,224,.16), transparent 46%),
+      radial-gradient(circle at 64% 62%, rgba(218,41,132,.12), transparent 48%),
+      radial-gradient(circle at 50% 50%, transparent 55%, rgba(134,188,37,.14) 72%, transparent 82%);
+    border:1px solid rgba(208,208,206,.07);
+    animation:orb-breathe 9.93s ease-in-out infinite;
+  }
+  @keyframes orb-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+  .eyebrow-dot{width:11px;height:11px;border-radius:50%;background:var(--green);margin-bottom:14px}
+  .eyebrow{
+    font-size:13px;font-weight:800;letter-spacing:.34em;color:var(--white);
+    margin:0 0 22px;text-transform:uppercase;
+  }
+  .eyebrow .dot-inline{color:var(--green);letter-spacing:0}
+  h1{
+    font-size:clamp(2rem,6.2vw,3.55rem);line-height:1.13;font-weight:800;
+    letter-spacing:-.015em;margin:0 0 22px;max-width:16ch;text-wrap:balance;
+  }
+  h1 .q{color:var(--green)}
+  .hero-sub{font-size:clamp(1.02rem,2.4vw,1.2rem);color:var(--grey);max-width:56ch;margin:0 0 26px}
+  .hero-claim{
+    font-size:clamp(1.02rem,2.4vw,1.18rem);line-height:1.6;color:var(--grey);
+    max-width:58ch;margin:0 0 38px;
+    border-top:1px solid var(--line);padding-top:24px;
+  }
+  .hero-claim strong{color:var(--white);font-weight:700}
+
+  /* ---------- PLAYER ---------- */
+  .player{
+    position:relative;aspect-ratio:16/9;background:#050505;
+    border:1px solid var(--line);border-radius:6px;overflow:hidden;
+  }
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .player-actions{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 0}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;min-height:44px;
+    padding:10px 20px;border-radius:999px;text-decoration:none;
+    font-size:15px;font-weight:700;line-height:1.2;
+    border:1px solid var(--grey-faint);color:var(--white);background:transparent;
+    transition:border-color .18s ease,background .18s ease,color .18s ease;
+  }
+  .btn:hover{border-color:var(--green);color:var(--green)}
+  .btn.primary{background:var(--green);border-color:var(--green);color:#000}
+  .btn.primary:hover{background:#97ce35;color:#000}
+  .btn svg{flex:none}
+
+  /* ---------- STANDFIRST ---------- */
+  .standfirst{
+    margin:64px 0 8px;padding:26px 0 0;border-top:3px solid var(--green);
+    font-size:clamp(1.15rem,2.8vw,1.42rem);line-height:1.5;font-weight:600;color:var(--white);
+    max-width:34ch;text-wrap:balance;
+  }
+  .standfirst em{color:var(--grey);font-weight:400}
+
+  /* ---------- BEATS ---------- */
+  .beats{padding:28px 0 8px}
+  .beat{
+    display:grid;grid-template-columns:118px 1fr;gap:6px 26px;
+    padding:30px 0;border-bottom:1px solid var(--line);
+    position:relative;
+  }
+  .beat:last-child{border-bottom:0}
+  .beat-time{
+    font-size:14px;font-weight:800;letter-spacing:.08em;color:var(--green);
+    white-space:nowrap;padding-top:3px;
+  }
+  .beat-time .day{display:block;color:var(--grey-faint);font-weight:600;letter-spacing:.14em;font-size:11px;margin-top:2px}
+  .beat-body{position:relative;padding-left:26px}
+  .beat-body::before{
+    content:"";position:absolute;left:-4px;top:9px;width:7px;height:7px;border-radius:50%;
+    background:var(--black);border:2px solid var(--green);
+  }
+  .beat h2{
+    font-size:12.5px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--grey);margin:0 0 9px;
+  }
+  .beat p{margin:0;color:var(--grey);font-size:clamp(1rem,2.2vw,1.08rem);line-height:1.68;max-width:62ch}
+  .beat p strong{color:var(--white);font-weight:700}
+
+  /* scroll reveal — content is visible by default; entering the viewport
+     plays a fade-up once, so nothing can ever be hidden from a reader. */
+  .reveal.in{animation:fade-up .7s ease both}
+  @keyframes fade-up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+  .receipt .num.long{font-size:clamp(1.25rem,2.6vw,1.55rem);white-space:nowrap}
+
+  /* ---------- RECEIPTS ---------- */
+  .receipts{padding:56px 0 8px}
+  .section-label{
+    font-size:12.5px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--grey);margin:0 0 20px;display:flex;align-items:center;gap:12px;
+  }
+  .section-label::after{content:"";flex:1;height:1px;background:var(--line)}
+  .receipt-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+    gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;
+  }
+  .receipt{background:var(--panel);padding:20px 18px 16px}
+  .receipt .num{
+    display:block;font-size:clamp(1.55rem,3.4vw,2rem);font-weight:800;line-height:1.1;
+    letter-spacing:-.01em;color:var(--white);font-variant-numeric:tabular-nums;
+  }
+  .receipt .num .unit{font-size:.52em;font-weight:700;color:var(--green);margin-left:2px}
+  .receipt .lbl{display:block;margin-top:6px;font-size:12.5px;line-height:1.45;color:var(--grey-dim);letter-spacing:.04em}
+
+  /* ---------- CREW ---------- */
+  .crew{padding:56px 0 8px}
+  .crew-list{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin:0}
+  .crew-item{padding:15px 0;border-bottom:1px solid var(--line)}
+  .crew-item dt{
+    font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--green);margin:0 0 4px;
+  }
+  .crew-item dd{margin:0;color:var(--white);font-size:16px;line-height:1.55}
+  .crew-item dd span{color:var(--grey-dim)}
+  .side-note{
+    margin:34px 0 0;font-size:clamp(1.05rem,2.5vw,1.2rem);font-weight:600;color:var(--white);
+  }
+
+  /* ---------- CLOSE ---------- */
+  .close{padding:84px 0 10px;text-align:left}
+  .close .big{
+    font-size:clamp(1.9rem,5.6vw,3.1rem);font-weight:800;line-height:1.18;letter-spacing:-.015em;
+    margin:0 0 30px;max-width:18ch;text-wrap:balance;
+  }
+  .close .big .dot{color:var(--green)}
+  .endcard{border-top:1px solid var(--line);padding-top:24px;max-width:62ch}
+  .endcard p{margin:0 0 10px;color:var(--grey);font-size:15.5px;line-height:1.65}
+  .endcard p:first-child{color:var(--white);font-weight:600}
+
+  /* ---------- FOOTER ---------- */
+  footer{margin-top:72px;border-top:1px solid var(--line);padding:30px 0 46px}
+  .foot-purpose{margin:0 0 10px;color:var(--white);font-weight:600;font-size:15.5px;max-width:60ch}
+  .foot-contact{margin:0;color:var(--grey-dim);font-size:15px}
+  .foot-contact a{color:var(--green);text-decoration:none;font-weight:700;border-bottom:1px solid rgba(134,188,37,.45);padding-bottom:1px}
+  .foot-contact a:hover{border-bottom-color:var(--green)}
+  .foot-links{margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px 26px}
+  .foot-links a{
+    color:var(--grey-dim);text-decoration:none;font-size:14px;display:inline-flex;align-items:center;min-height:36px;
+  }
+  .foot-links a:hover{color:var(--white)}
+
+  @media (max-width:760px){
+    :root{--pad:30px}
+    .hero{padding-top:46px}
+    .orb{width:300px;height:300px;top:-50px;right:-120px}
+    .beat{grid-template-columns:1fr;gap:4px;padding:26px 0}
+    .beat-time .day{display:inline;margin:0 0 0 8px}
+    .beat-body{padding-left:20px}
+    .crew-list{grid-template-columns:1fr}
+    .receipt-grid{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
+  }
+  @media (max-width:400px){
+    :root{--pad:26px}
+    body{font-size:16px}
+    .player-actions .btn{width:100%;justify-content:center}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .orb{animation:none}
+    .reveal{opacity:1;transform:none;transition:none}
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="orb" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow-dot" aria-hidden="true"></div>
+    <p class="eyebrow">What If<span class="dot-inline">.</span></p>
+    <h1>What If — The AI Dossier, compressed to a <span class="q">question.</span></h1>
+    <p class="hero-sub">A 49-second concept spot for Deloitte&rsquo;s AI Institute — 139 published use cases, retold as the questions they install. The video is the hero; everything below it is how it got made.</p>
+    <p class="hero-claim"><strong>Nikhil opened no production software to make this.</strong> Every step — research, script, voice, music, motion, quality control — was generative AI, directed and orchestrated by him.</p>
+
+    <div class="player">
+      <iframe src="https://www.youtube.com/embed/rr5JcR4lYog" title="What If — The AI Dossier (concept film)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="player-actions">
+      <a class="btn primary" href="https://youtu.be/rr5JcR4lYog" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+        Watch on YouTube
+      </a>
+      <a class="btn" href="https://drive.google.com/file/d/1JNCGrrMG_tqrcc3rAhHh7aaxZ8vf8EQd/view" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        Captions (.srt)
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="standfirst">A concept for the Deloitte AI Institute. <em>The film is the argument; the record below it is the proof it was made properly.</em></p>
+
+  <section class="beats" aria-label="Production record">
+
+    <article class="beat reveal">
+      <div class="beat-time">4:39 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>The Find</h2>
+        <p>Nik surfaces the AI Dossier — the Deloitte AI Institute&rsquo;s own compendium: <strong>139 use cases</strong> across six industries and private equity.</p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">4:50 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>The Page Today</h2>
+        <p>The Dossier&rsquo;s web page leads with a silent animated loop over a list almost nobody finishes. The proposal: compress the whole publication into a spot that <strong>hands the audience questions instead of homework.</strong></p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">5:11 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>The Asset</h2>
+        <p>The hero loop, pulled from the page and inspected: 9.93 seconds, 1080p, silent — a luminous waveform orb wrapped around a dotted globe. It doesn&rsquo;t read as decoration. <strong>It reads as a voice.</strong></p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">5:11 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>The Director&rsquo;s Call</h2>
+        <p>Nik places the orb on the right of the frame, exactly where it sits in Deloitte&rsquo;s hero — <strong>the AI, speaking.</strong> The infographic takes the left. The frame&rsquo;s ground becomes pure black so Deloitte&rsquo;s own animation composites seamlessly, no box, no border.</p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">5:15 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>The Treatment</h2>
+        <p>Script and storyboard written and staged: eight lines, <strong>every &lsquo;what if&rsquo; a real case from the Dossier</strong> — the store that restocks itself, the claim judged fairly, the supply chain that sees around corners. The turn is the Dossier&rsquo;s own refrain: its cases keep ending with a human in charge.</p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">5:24 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>Parallel Commissions</h2>
+        <p>Voice and music commissioned at the same time, not in sequence: Instinct takes the narration (four voices), Mr. Bigger composes the beds against the script and beat map — <strong>music written to a plan, not to a recording</strong>, at 62–65 seconds so the mix can conform it to the locked voice. Never the reverse.</p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">5:42 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>A Music Department</h2>
+        <p>Mid-production, the fleet gains a capability: ACE-Step 1.5 — an open-source music model — installed on the Legion&rsquo;s RTX 4070 and verified with a real 30-second generation. Bigger&rsquo;s commission stands; <strong>the fallback now answers to a prompt</strong> at 2 a.m.</p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">5:55 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>Takes and Beds</h2>
+        <p>Four dry VO takes and two original beds land. Every take is transcribed and diffed against the locked script — word-complete, all four. The narrator flags three claims as unverified rather than changing them; <strong>all three check out against the Dossier itself.</strong> Both beds measure as composed: a build, a true near-silence where the turn will sit, a warm resolve.</p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">6:00 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>Casting</h2>
+        <p>The recommendation is the pulse-led cut. The director picks the intimate one instead: F2 &ldquo;Despina&rdquo; — smooth, polished, composed — over Bed 2, felt piano and restrained strings. The recommender&rsquo;s job is to recommend; <strong>the director&rsquo;s job is the call.</strong></p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">6:48 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>The Build</h2>
+        <p>The timing map is measured from Despina&rsquo;s actual recording — she reads the count and the turn as one breath, so the turn begins where her voice drops. The bed is pre-rolled 9.5 seconds so <strong>its composed silence centres exactly under &lsquo;with a person, still in charge.&rsquo;</strong> Rendered on dell-nik; verified frame by frame and by audio cross-correlation: 48.6 seconds, the counter landing on exactly <span data-count="139">139</span>.</p>
+      </div>
+    </article>
+
+    <article class="beat reveal">
+      <div class="beat-time">10:31 PM<span class="day">DEC 3</span></div>
+      <div class="beat-body">
+        <h2>Release</h2>
+        <p>The director approves the master. It is filed to Drive, published unlisted on the TeamBotics YouTube channel — <strong>its ID verified independently before it was embedded anywhere</strong> — and given this page.</p>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="receipts reveal" aria-label="Production receipts">
+    <h2 class="section-label">Receipts</h2>
+    <div class="receipt-grid">
+      <div class="receipt"><span class="num"><span data-count="48.6" data-decimals="1">48.6</span><span class="unit">s</span></span><span class="lbl">runtime</span></div>
+      <div class="receipt"><span class="num long">1920×1080</span><span class="lbl">frame size</span></div>
+      <div class="receipt"><span class="num"><span data-count="30">30</span><span class="unit">fps</span></span><span class="lbl">frame rate</span></div>
+      <div class="receipt"><span class="num"><span data-count="139">139</span></span><span class="lbl">cases</span></div>
+      <div class="receipt"><span class="num"><span data-count="8">8</span></span><span class="lbl">lines</span></div>
+      <div class="receipt"><span class="num"><span data-count="4">4</span></span><span class="lbl">VO takes</span></div>
+      <div class="receipt"><span class="num"><span data-count="2">2</span></span><span class="lbl">original beds</span></div>
+      <div class="receipt"><span class="num"><span data-count="1">1</span></span><span class="lbl">locked take</span></div>
+      <div class="receipt"><span class="num"><span data-count="13">13</span></span><span class="lbl">caption cues</span></div>
+      <div class="receipt"><span class="num"><span data-count="0">0</span></span><span class="lbl">stock footage</span></div>
+      <div class="receipt"><span class="num"><span data-count="0">0</span></span><span class="lbl">stock music</span></div>
+      <div class="receipt"><span class="num"><span data-count="0">0</span></span><span class="lbl">software opened by the director</span></div>
+    </div>
+  </section>
+
+  <section class="crew reveal" aria-label="Crew">
+    <h2 class="section-label">Crew</h2>
+    <dl class="crew-list">
+      <div class="crew-item"><dt>Directed by</dt><dd>Nikhil Khedkar</dd></div>
+      <div class="crew-item"><dt>Narration</dt><dd>Instinct <span>(F2 &ldquo;Despina&rdquo;)</span></dd></div>
+      <div class="crew-item"><dt>Music</dt><dd>Codex / Mr. Bigger <span>(Bed 2, piano-led)</span></dd></div>
+      <div class="crew-item"><dt>Script, storyboard, timing map, production &amp; QC</dt><dd>Muse</dd></div>
+      <div class="crew-item"><dt>Hero animation</dt><dd>Deloitte&rsquo;s own, <span>used as a concept element</span></dd></div>
+      <div class="crew-item"><dt>Local music capability</dt><dd>ACE-Step 1.5, legion-win <span>(standby)</span></dd></div>
+    </dl>
+  </section>
+
+  <section class="close reveal" aria-label="Close">
+    <p class="big">The only question left is yours<span class="dot">.</span></p>
+    <div class="endcard">
+      <p>The AI Dossier — 139 use cases, published by the Deloitte AI Institute.</p>
+      <p>Concept film. Directed by Nikhil Khedkar. Narration and motion produced with AI. Hero animation: Deloitte&rsquo;s own, used as a concept element.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-purpose">Concept film and production record submitted with my application for an applied AI role.</p>
+    <p class="foot-contact">Contact: <a href="mailto:nickhilster@gmail.com">nickhilster@gmail.com</a></p>
+    <nav class="foot-links" aria-label="Film links">
+      <a href="https://youtu.be/rr5JcR4lYog" target="_blank" rel="noopener">What If — The AI Dossier on YouTube</a>
+      <a href="https://www.deloitte.com/us/en/what-we-do/capabilities/applied-artificial-intelligence/content/ai-use-cases.html" target="_blank" rel="noopener">The AI Dossier — Deloitte AI Institute</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Scroll reveal */
+  var revealEls = document.querySelectorAll(".reveal");
+  if (reduce || !("IntersectionObserver" in window)) {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Count-up */
+  var counted = new WeakSet();
+  function countUp(el){
+    if (counted.has(el)) return; counted.add(el);
+    var target = parseFloat(el.getAttribute("data-count"));
+    var decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
+    if (isNaN(target)) return;
+    if (reduce) { el.textContent = target.toFixed(decimals); return; }
+    var dur = 1100, start = null;
+    function frame(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = (target * eased).toFixed(decimals);
+      if (p < 1) requestAnimationFrame(frame);
+      else el.textContent = target.toFixed(decimals);
+    }
+    requestAnimationFrame(frame);
+  }
+  var counters = document.querySelectorAll("[data-count]");
+  if (!("IntersectionObserver" in window)) {
+    counters.forEach(countUp);
+  } else {
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { countUp(e.target); cio.unobserve(e.target); }
+      });
+    }, { threshold: 0.4 });
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
