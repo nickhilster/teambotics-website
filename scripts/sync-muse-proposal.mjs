@@ -3,7 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const repository = "nickhilster/muse-proposal";
-const revision = "ed25d44d1989415923ce2df195bfe47dc595c956";
+const revision = "5459a845e253b99315e16295f9984ec6488d09c3";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outputDirectory = path.join(root, "public", "muse");
 const apiUrl = `https://api.github.com/repos/${repository}/git/trees/${revision}?recursive=1`;
@@ -23,7 +23,7 @@ if (tree.truncated || !Array.isArray(tree.tree)) {
 const files = tree.tree
   .filter((entry) =>
     entry.type === "blob" &&
-    (entry.path === "index.html" || entry.path.startsWith("assets/") || entry.path.startsWith("docs/bob-") || entry.path.startsWith("seniors/") || entry.path.startsWith("green-room/")),
+    (entry.path === "index.html" || entry.path.startsWith("assets/") || entry.path.startsWith("docs/bob-") || entry.path.startsWith("seniors/") || entry.path.startsWith("green-room/") || entry.path.startsWith("audit/")),
   )
   .map((entry) => entry.path)
   .sort();
