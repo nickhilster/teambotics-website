@@ -22,19 +22,28 @@ export interface C22Entry {
 }
 
 export const c22Status = {
-  headline: "Not law yet — Senate passes the bill, it now returns to the House of Commons",
-  body: "Bill C-22 has passed the House of Commons and, on December 3, passed third reading in the Senate as amended. LEGISinfo records third reading in the Senate on December 3 and a message sent to the House of Commons the same day. Because the Senate changed the bill, the House must now consider the Senate's amendments and agree to the exact same text before the bill can receive Royal Assent. Until both chambers agree and Royal Assent is given, none of it is in force — nothing in this bill is the law today.",
-  lastChecked: "December 4, 2026",
+  headline: "Not law yet — government asks the House to reject several Senate amendments",
+  body: "Bill C-22 passed the House of Commons and, on December 3, passed third reading in the Senate as amended, so it returned to the House of Commons. On December 4, the Minister of Public Safety gave notice of the government's response: a motion that agrees with some Senate amendments but rejects several of the Senate's safeguards, including its new annual reporting requirement and parts of its necessity-and-proportionality test, and proposes different wording for ministerial orders. The House has not yet voted on that motion. If it passes, a message goes back to the Senate, which must decide whether to accept the House's position. Until both chambers agree on the exact same text and Royal Assent is given, none of it is in force — nothing in this bill is the law today.",
+  lastChecked: "December 5, 2026",
   sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
   sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
 };
 
 export const c22NextSteps: string[] = [
-  "The House of Commons considers the Senate's amendments — the House has to agree to the exact same text, or send the bill back with its own response.",
-  "The bill receives Royal Assent and becomes law. Part 1 would then take effect 180 days later.",
+  "The House of Commons debates and votes on the government's motion on the Senate's amendments — the motion is listed on the Order Paper for the December 7 sitting.",
+  "If the House passes the motion, a message goes back to the Senate, which must decide whether to accept the House's position or insist on its own amendments.",
+  "Once both chambers agree on the exact same text, the bill receives Royal Assent and becomes law. Part 1 would then take effect 180 days later.",
 ];
 
 export const c22Entries: C22Entry[] = [
+  {
+    date: "2026-12-04",
+    dateLabel: "December 4, 2026",
+    title: "Government asks the House to reject several Senate amendments",
+    body: "On December 4, the Minister of Public Safety gave notice of a motion setting out the government's answer to the Senate's amendments — it is listed in the House of Commons Order Paper and Notice Paper for the December 7 sitting. The government agrees with some of the Senate's amendments, but respectfully disagrees with several of its safeguards: amendment 3, the Senate's new annual report on subscriber-information production orders, including the charges and convictions that followed and demographic statistics on the people involved; amendment 4(a)(ii), a Senate sentence in the definition of a systemic vulnerability dealing with actions that circumvent, remove or reduce the effectiveness of electronic protections; and parts of amendment 4 that would have required every individual obligation resulting from a regulation or a ministerial order to be analyzed separately for necessity and proportionality. For ministerial orders, the government instead proposes its own wording for amendment 4(d)(i): the Minister may make an order only if satisfied that the order is \"necessary and proportional in the circumstances\", taking the listed factors into account. The House has not yet voted on the motion — if it passes, a message goes back to the Senate with the House's position. The bill is not law and has not received Royal Assent.",
+    sourceLabel: "House of Commons — Order Paper and Notice Paper No. 180 (Dec 7, 2026), Motions Respecting Senate Amendments to Bills",
+    sourceUrl: "https://www.ourcommons.ca/documentviewer/en/45-1/house/sitting-180/order-notice/page-13",
+  },
   {
     date: "2026-12-03",
     dateLabel: "December 3, 2026",
