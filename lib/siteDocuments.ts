@@ -16,6 +16,13 @@ const SITE_DOCUMENTS = {
     description: "Terms governing the use of the Teambotics public website and assistant experience.",
     route: "/terms",
   },
+  codexsidecarPrivacy: {
+    filePath: "docs/codexsidecar-privacy-policy.md",
+    title: "CodexSidecar Privacy Policy",
+    eyebrow: "Policy",
+    description: "How the CodexSidecar desktop app handles your data: local-first, on your device.",
+    route: "/privacy/codexsidecar",
+  },
 } as const;
 
 export type SiteDocumentId = keyof typeof SITE_DOCUMENTS;
