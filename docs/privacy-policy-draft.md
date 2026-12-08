@@ -28,8 +28,6 @@ We keep this policy as plain as possible. If you have questions, contact us at h
 
 **Cookies and local storage.** The Site may use cookies or browser storage for functional purposes, such as remembering your theme preference. We do not use third-party advertising cookies. If we add analytics or marketing cookies in the future, this policy will be updated before they are deployed.
 
-*Note: Vercel Analytics operates without cookies and does not collect personally identifiable data. No cookie consent banner is required for analytics under current configuration. If a consent layer or additional tracking is added in future, this section must be updated before deployment.*
-
 ### 3. Information We Do Not Collect
 
 We do not collect payment or financial information through the Site. We do not build behavioral advertising profiles. We do not sell personal information.
@@ -56,8 +54,6 @@ We do not use your information to make automated decisions that have legal or si
 **Lead form data.** Submitted form data is stored in a Neon-hosted PostgreSQL database. Access is restricted. We take reasonable steps to protect data in transit and at rest.
 
 **Chatbot processing.** When the chatbot feature is active, your messages may be sent to OpenAI's API for processing. OpenAI processes inputs under their own terms of service and privacy policy. We do not use chatbot interactions to train OpenAI's models under our current agreement.
-
-*Note: OpenAI's API terms (as of 2024) state that data submitted via the API is not used to train models by default. Verify this remains current before publishing. A formal Data Processing Agreement with OpenAI is recommended if the chatbot handles any personal data from users — confirm with counsel whether the current use case requires one under PIPEDA.*
 
 ---
 
@@ -94,7 +90,7 @@ Depending on where you are located, you may have rights regarding your personal 
 
 To make a request, contact us at hello@teambotics.app. We will respond within a reasonable timeframe.
 
-Teambotics Inc. is incorporated in Ontario, Canada. This policy is written in compliance with Canada's Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy law. If you are located outside Canada, please be aware that your information may be processed in Canada. We do not currently direct our services at residents of the EU/EEA or California, and do not make representations under GDPR or CCPA. If this changes, this policy will be updated accordingly. *Confirm with counsel before publishing if the user base includes EU or California residents.*
+Teambotics Inc. is incorporated in Ontario, Canada. This policy is written in compliance with Canada's Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable provincial privacy law. If you are located outside Canada, please be aware that your information may be processed in Canada. We do not currently direct our services at residents of the EU/EEA or California, and do not make representations under GDPR or CCPA. If this changes, this policy will be updated accordingly.
 
 ---
 
