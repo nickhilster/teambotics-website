@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { requireAdmin } from '@/lib/adminRoute';
+import { publicationHandoff, wouldChangePublishedPost } from '@/lib/blog/publishing-policy';
 import { getNeonClient } from '@/lib/neon';
 
 type PostRow = {
@@ -26,7 +27,9 @@ export async function PUT(
     const body = (await request.json()) as Record<string, unknown>;
     const { title, slug, excerpt, content, cover_image_url, author, tags, status } = body;
 
-    const safeStatus = status === 'published' ? 'published' : 'draft';
+    if (wouldChangePublishedPost(status)) {
+      return NextResponse.json(publicationHandoff, { status: 409 });
+    }
     const safeTags = Array.isArray(tags)
       ? tags
       : typeof tags === 'string'
@@ -48,12 +51,8 @@ export async function PUT(
       return NextResponse.json({ error: 'Post not found.' }, { status: 404 });
     }
 
-    // Preserve published_at when re-publishing; clear it when reverting to draft
-    let publishedAt: string | null = current.published_at ?? null;
-    if (safeStatus === 'published' && !publishedAt) {
-      publishedAt = new Date().toISOString();
-    } else if (safeStatus === 'draft') {
-      publishedAt = null;
+    if (wouldChangePublishedPost(status, current.status)) {
+      return NextResponse.json(publicationHandoff, { status: 409 });
     }
 
     const rows = await client.query(
@@ -61,7 +60,7 @@ export async function PUT(
        SET title = $1, slug = $2, excerpt = $3, content = $4,
            cover_image_url = $5, author = $6, tags = $7, status = $8,
            published_at = $9, updated_at = now()
-       WHERE id = $10
+       WHERE id = $10 AND status = 'draft'
        RETURNING *`,
       [
         title ? String(title).trim() : current.title,
@@ -73,13 +72,14 @@ export async function PUT(
           : null,
         typeof author === 'string' && author.trim() ? author.trim() : current.author,
         safeTags,
-        safeStatus,
-        publishedAt,
+        'draft',
+        null,
         id,
       ],
     );
 
     const post = Array.isArray(rows) ? rows[0] : null;
+    if (!post) return NextResponse.json(publicationHandoff, { status: 409 });
     return NextResponse.json({ ok: true, post });
   } catch (err) {
     const isDuplicate = err instanceof Error && err.message.includes('unique');
@@ -101,7 +101,10 @@ export async function DELETE(
 
   try {
     const client = await getNeonClient();
-    await client.query(`DELETE FROM blog_posts WHERE id = $1`, [id]);
+    const rows = await client.query(`DELETE FROM blog_posts WHERE id = $1 AND status = 'draft' RETURNING id`, [id]);
+    if (!Array.isArray(rows) || !rows.length) {
+      return NextResponse.json(publicationHandoff, { status: 409 });
+    }
     return NextResponse.json({ ok: true });
   } catch {
     return NextResponse.json({ error: 'Failed to delete post.' }, { status: 500 });

@@ -20,7 +20,7 @@ The blog publishes a self-updating "Teambotics Values" page, written for both hu
 - Agent-readable markdown mirror: `https://blog.teambotics.app/values.md`
 - Underlying structured data: `https://www.teambotics.app/api/values`
 
-The values are hand-maintained in `lib/values/values.json`, model-agnostic by design: no LLM API call, no cron, no DB. Whichever agent publishes a post (via `scripts/create-blog-post.ts` or a seed script) re-scans the archive against the file and updates it in the same change if the new post evidences a value not yet captured. `app/api/values/route.ts` just serves that file as-is.
+The website API proxies the same reviewed document used by the TeamBotics blog's HTML and Markdown, without a duplicate local values file. Live articles are published in [BLOGS](https://github.com/nickhilster/BLOGS/blob/main/teambotics/PUBLISHING.md); the website editor saves drafts only. Legacy rows and read APIs remain for compatibility and coordinated rollback. Set `VALUES_BLOG_ORIGIN` on an isolated website preview to its paired blog preview. Leave it unset in production.
 
 The blog page (`blog/src/pages/values.astro`) and its markdown mirror (`blog/src/pages/values.md.ts`) both fetch `/api/values` at request time.
 

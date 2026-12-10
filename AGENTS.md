@@ -23,3 +23,7 @@ This repo's work items live in `.tracker/issues/*.md` — one markdown file per 
 ## Subpage visual design
 
 Use the mounted homepage (`components/home/ConsultancyHome.tsx` and `components/home/ConsultancyHome.module.css`) as the visual source of truth for first-party Teambotics subpages. Match its cream/sage palette, Geist typography, large tightly tracked editorial headings, uppercase monospaced eyebrows, generous spacing, thin rules, and mostly square surfaces. Do not copy legacy global product-page treatments (neon accents, dark gradients, rounded cards, glows, and heavy shadows). Compare new subpages against the rendered homepage at desktop and mobile widths. Content-specific layouts are welcome within the same visual language; standalone product microsites require separate design consideration.
+
+## TeamBotics blog values
+
+The [BLOGS publication guide](https://github.com/nickhilster/BLOGS/blob/main/teambotics/PUBLISHING.md) defines the single live publication path. This site's admin editor saves drafts only. Do not run legacy seed/enrichment scripts or edit deployed articles through Neon. The website `/api/values` mirrors the reviewed blog JSON; do not add a local fallback that can be mistaken for current policy.

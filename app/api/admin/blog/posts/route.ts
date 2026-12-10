@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { requireAdmin } from '@/lib/adminRoute';
+import { publicationHandoff, wouldChangePublishedPost } from '@/lib/blog/publishing-policy';
 import { getNeonClient } from '@/lib/neon';
 
 export async function GET() {
@@ -32,8 +33,9 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'title and slug are required.' }, { status: 400 });
     }
 
-    const safeStatus = status === 'published' ? 'published' : 'draft';
-    const publishedAt = safeStatus === 'published' ? new Date().toISOString() : null;
+    if (wouldChangePublishedPost(status)) {
+      return NextResponse.json(publicationHandoff, { status: 409 });
+    }
     const safeTags = Array.isArray(tags)
       ? tags
       : typeof tags === 'string'
@@ -56,8 +58,8 @@ export async function POST(request: Request) {
         typeof cover_image_url === 'string' && cover_image_url.trim() ? cover_image_url.trim() : null,
         typeof author === 'string' && author.trim() ? author.trim() : 'Nikhil Khedkar',
         safeTags,
-        safeStatus,
-        publishedAt,
+        'draft',
+        null,
       ],
     );
 
