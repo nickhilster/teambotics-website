@@ -22,20 +22,28 @@ export interface C22Entry {
 }
 
 export const c22Status = {
-  headline: "Not law yet — government asks the House to reject several Senate amendments",
-  body: "Bill C-22 passed the House of Commons and, on December 3, passed third reading in the Senate as amended, so it returned to the House of Commons. On December 4, the Minister of Public Safety gave notice of the government's response: a motion that agrees with some Senate amendments but rejects several of the Senate's safeguards, including its new annual reporting requirement and parts of its necessity-and-proportionality test, and proposes different wording for ministerial orders. The House has not yet voted on that motion. If it passes, a message goes back to the Senate, which must decide whether to accept the House's position. Until both chambers agree on the exact same text and Royal Assent is given, none of it is in force — nothing in this bill is the law today.",
-  lastChecked: "December 5, 2026",
+  headline: "Not law yet — House adopts the motion on the Senate amendments",
+  body: "Bill C-22 passed third reading in the Senate as amended on December 3 and returned to the House of Commons. On December 9, the House adopted the Minister of Public Safety's motion respecting the Senate amendments — the motion described in the December 4 entry below. LEGISinfo records December 9 as concurrence in the motion respecting Senate amendments, and it does not show Royal Assent. The Senate must now decide whether to accept the House's position. Until both chambers agree on the exact same text and Royal Assent is given, none of it is in force — nothing in this bill is the law today.",
+  lastChecked: "December 10, 2026",
   sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
   sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
 };
 
 export const c22NextSteps: string[] = [
-  "The House of Commons debates and votes on the government's motion on the Senate's amendments — the motion is listed on the Order Paper for the December 7 sitting.",
-  "If the House passes the motion, a message goes back to the Senate, which must decide whether to accept the House's position or insist on its own amendments.",
+  "The Senate considers the House's position on its amendments and decides whether to accept it or insist on its own amendments.",
+  "The House of Commons stands adjourned until January 25, 2027, so any further House step would wait until it sits again.",
   "Once both chambers agree on the exact same text, the bill receives Royal Assent and becomes law. Part 1 would then take effect 180 days later.",
 ];
 
 export const c22Entries: C22Entry[] = [
+  {
+    date: "2026-12-09",
+    dateLabel: "December 9, 2026",
+    title: "House deems the motion on the Senate amendments adopted on division",
+    body: "On December 9, after discussions among the parties, the House of Commons agreed by unanimous consent to a motion that, among other things, deemed adopted on division the motion respecting the Senate amendments to Bill C-22 standing on the Notice Paper in the name of the Minister of Public Safety — the motion described in the December 4 entry below. Hansard then records for Bill C-22: \"Motion agreed to, amendments read the second time and concurred in.\" The same unanimous-consent motion provided that the House would stand adjourned until Monday, January 25, 2027, and that for the purpose of Standing Order 28 it would be deemed to have sat on December 10 and December 11, 2026.",
+    sourceLabel: "House of Commons — Debates (Hansard) No. 182 (Dec 9, 2026)",
+    sourceUrl: "https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-182/hansard",
+  },
   {
     date: "2026-12-04",
     dateLabel: "December 4, 2026",
