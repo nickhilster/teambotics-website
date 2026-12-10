@@ -1,6 +1,7 @@
-import { NextResponse } from "next/server";
-import { getSiteValues } from "@/lib/values/values";
+import { proxyReviewedValues } from "@/lib/values/proxy";
+
+export const dynamic = 'force-dynamic';
 
 export async function GET() {
-  return NextResponse.json(getSiteValues());
+  return proxyReviewedValues(process.env.VALUES_BLOG_ORIGIN);
 }

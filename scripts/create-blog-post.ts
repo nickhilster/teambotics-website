@@ -14,10 +14,7 @@
  *   pnpm tsx scripts/create-blog-post.ts "predictive maintenance using sensor data"
  *   pnpm tsx scripts/create-blog-post.ts "how to evaluate an LLM vendor for operational use"
  *
- * After publishing (status: published, not --draft), re-read lib/values/values.json against
- * the new post and update it in the same change if the post evidences a value not yet
- * captured, or strengthens an existing item's evidence. See README.md's "Teambotics Values"
- * section for why this is a manual step rather than an API call.
+ * Draft only. The BLOGS publication PR owns the required values review.
  */
 
 import OpenAI from 'openai';
@@ -172,6 +169,7 @@ async function run() {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
   const asDraft = args.includes('--draft');
+  if (!dryRun && !asDraft) throw new Error('Direct publishing retired. Use --draft and publish via the BLOGS review gate.');
   const topic = args.find((a) => !a.startsWith('--'));
 
   if (!topic) {
@@ -231,8 +229,8 @@ async function run() {
     process.exit(1);
   }
 
-  const status = asDraft ? 'draft' : 'published';
-  const publishedAt = asDraft ? null : new Date().toISOString();
+  const status = 'draft';
+  const publishedAt = null;
 
   await sql`
     INSERT INTO blog_posts (title, slug, excerpt, content, cover_image_url, author, tags, status, published_at)
@@ -250,9 +248,7 @@ async function run() {
   `;
 
   console.log(`\n✓ Post "${title}" saved as ${status}.`);
-  if (status === 'published') {
-    console.log(`  → blog.teambotics.app/${slug}`);
-  }
+
 }
 
 run().catch((err) => {

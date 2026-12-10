@@ -66,7 +66,6 @@ export default function BlogAdminPage() {
   const [formCoverImageUrl, setFormCoverImageUrl] = useState('');
   const [formAuthor, setFormAuthor] = useState('Nikhil Khedkar');
   const [formTags, setFormTags] = useState('');
-  const [formStatus, setFormStatus] = useState<'draft' | 'published'>('draft');
   const [isSaving, setIsSaving] = useState(false);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [showPreview, setShowPreview] = useState(false);
@@ -150,7 +149,7 @@ export default function BlogAdminPage() {
       cover_image_url: formCoverImageUrl,
       author: formAuthor,
       tags: formTags.split(',').map((t) => t.trim()).filter(Boolean),
-      status: formStatus,
+      status: 'draft',
     };
 
     try {
@@ -192,24 +191,6 @@ export default function BlogAdminPage() {
     }
   }
 
-  async function togglePublish(post: BlogPost) {
-    const newStatus = post.status === 'published' ? 'draft' : 'published';
-    try {
-      const res = await fetch(`/api/admin/blog/posts/${post.id}`, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ status: newStatus }),
-      });
-      if (!res.ok) {
-        const data = (await res.json()) as { error?: string };
-        throw new Error(data.error ?? 'Failed to update status.');
-      }
-      await loadPosts();
-    } catch (err) {
-      setListError(err instanceof Error ? err.message : 'Failed to update status.');
-    }
-  }
-
   // --- Editor helpers ---
   function openNewPost() {
     setEditingPost(null);
@@ -220,7 +201,6 @@ export default function BlogAdminPage() {
     setFormCoverImageUrl('');
     setFormAuthor('Nikhil Khedkar');
     setFormTags('');
-    setFormStatus('draft');
     setSlugManuallyEdited(false);
     setSaveError(null);
     setShowPreview(false);
@@ -236,7 +216,6 @@ export default function BlogAdminPage() {
     setFormCoverImageUrl(post.cover_image_url ?? '');
     setFormAuthor(post.author);
     setFormTags(post.tags.join(', '));
-    setFormStatus(post.status);
     setSlugManuallyEdited(true);
     setSaveError(null);
     setShowPreview(false);
@@ -302,6 +281,10 @@ export default function BlogAdminPage() {
           </button>
         </div>
       </header>
+      <p className="blog-admin-publishing-note">
+        This editor saves drafts. To publish, revise, or remove a live article, use the{' '}
+        <a href="https://github.com/nickhilster/BLOGS/blob/main/teambotics/PUBLISHING.md">BLOGS publication workflow</a>.
+      </p>
 
       <div className="admin-content">
         {view === 'list' ? (
@@ -360,14 +343,7 @@ export default function BlogAdminPage() {
                         <td>{formatDate(post.updated_at)}</td>
                         <td>
                           <div className="blog-admin-action-group">
-                            <button
-                              type="button"
-                              className="blog-admin-action"
-                              title={post.status === 'published' ? 'Unpublish' : 'Publish'}
-                              onClick={() => void togglePublish(post)}
-                            >
-                              {post.status === 'published' ? <EyeOff size={15} /> : <Eye size={15} />}
-                            </button>
+                            {post.status === 'draft' ? <>
                             <button
                               type="button"
                               className="blog-admin-action"
@@ -384,6 +360,7 @@ export default function BlogAdminPage() {
                             >
                               <Trash2 size={15} />
                             </button>
+                            </> : <a href={`https://blog.teambotics.app/${post.slug}`}>View live article</a>}
                           </div>
                         </td>
                       </tr>
@@ -472,18 +449,6 @@ export default function BlogAdminPage() {
                       value={formAuthor}
                       onChange={(e) => setFormAuthor(e.target.value)}
                     />
-                  </div>
-                  <div className="blog-admin-field">
-                    <label className="blog-admin-label" htmlFor="post-status">Status</label>
-                    <select
-                      id="post-status"
-                      className="blog-admin-input"
-                      value={formStatus}
-                      onChange={(e) => setFormStatus(e.target.value as 'draft' | 'published')}
-                    >
-                      <option value="draft">Draft</option>
-                      <option value="published">Published</option>
-                    </select>
                   </div>
                 </div>
 

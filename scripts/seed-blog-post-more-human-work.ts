@@ -186,7 +186,12 @@ async function run() {
   console.log(`  ✓  Seeded or updated "${POST.title}"`);
 }
 
-run().catch((err) => {
+// Kept for historical provenance only; production publishing moved to BLOGS.
+const retired = async () => {
+  throw new Error("Legacy blog writes are retired. Publish through the BLOGS review gate.");
+};
+void run;
+retired().catch((err) => {
   console.error("Seed failed:", err);
   process.exit(1);
 });
