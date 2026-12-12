@@ -4,7 +4,7 @@ import styles from "./features.module.css";
 
 export const metadata: Metadata = {
   title: "Features | CodexSidecar",
-  description: "A look at the session organization, local context, and review tools in the CodexSidecar internal prototype.",
+  description: "A look at the session organization, local context, and review tools in CodexSidecar.",
   alternates: { canonical: "https://codexsidecar.teambotics.app/features" },
 };
 
@@ -19,13 +19,13 @@ export default function CodexSidecarFeaturesPage() {
   </header>
   <main id="main">
     <section className={`${styles.featuresIntro} ${styles.wrap}`} aria-labelledby="page-heading">
-      <p className={styles.status}>Internal prototype</p>
+      <p className={styles.status}>Available on Windows</p>
       <h1 id="page-heading">Find the work. Keep the context.</h1>
-      <p>Browse and organize your Codex data locally, or start a real Codex desktop chat from Sidecar. These features are being tested internally and aren’t generally available.</p>
-      <div className={base.heroActions}><a className={base.buttonPrimary} href="#preview">Explore the features</a><a className={base.textLink} href="#roadmap">See what’s still being tested</a></div>
+      <p>Browse and organize your Codex data locally, or start a real Codex desktop chat from Sidecar. CodexSidecar is available on Windows from the Microsoft Store. No public Linux download yet.</p>
+      <div className={base.heroActions}><a className={base.buttonPrimary} href="https://apps.microsoft.com/detail/9N6CLCF1STVL">Get it from the Microsoft Store</a><a className={base.textLink} href="#preview">Explore the features</a></div>
     </section>
     <section className={`${base.howSection} ${styles.wrap}`} id="preview" aria-labelledby="preview-heading">
-      <div className={`${base.sectionHeading} ${styles.sectionHeading}`}><p className={`${base.eyebrow} ${styles.eyebrow}`}>Implemented in the internal prototype</p><h2 id="preview-heading">What Sidecar can do today</h2></div>
+      <div className={`${base.sectionHeading} ${styles.sectionHeading}`}><p className={`${base.eyebrow} ${styles.eyebrow}`}>What is in the app</p><h2 id="preview-heading">What Sidecar can do today</h2></div>
       <ul className={`${base.featureGrid} ${styles.reviewGrid}`}>
         <li className={`${base.featureCard} ${styles.featureCard}`}>
           <span className={`${base.featureIcon} ${base.iconBlue}`} aria-hidden="true">⌕</span>
@@ -78,7 +78,7 @@ export default function CodexSidecarFeaturesPage() {
       <a className={base.buttonPrimary} href="https://codexsidecar.teambotics.app/">Back to CodexSidecar</a>
     </section>
   </main>
-  <footer className={`${base.footer} ${styles.siteFooter}`}><a className={base.brand} href="https://codexsidecar.teambotics.app/"><span className={base.brandMark} aria-hidden="true">C</span>codexsidecar</a><span>A local-first companion for Codex workflows.</span><span className={`${base.prototypeLabel} ${styles.prototypeLabel}`}>INTERNAL PROTOTYPE</span></footer>
+  <footer className={`${base.footer} ${styles.siteFooter}`}><a className={base.brand} href="https://codexsidecar.teambotics.app/"><span className={base.brandMark} aria-hidden="true">C</span>codexsidecar</a><span>A local-first companion for Codex workflows.</span><span><a href="https://www.teambotics.app/privacy/codexsidecar">Privacy</a></span></footer>
     </div>
   );
 }

@@ -3,6 +3,8 @@ import Image from "next/image";
 import styles from "./page.module.css";
 
 const pageUrl = "https://codexsidecar.teambotics.app/";
+const storeUrl = "https://apps.microsoft.com/detail/9N6CLCF1STVL";
+const privacyUrl = "https://www.teambotics.app/privacy/codexsidecar";
 
 export const metadata: Metadata = {
   title: "CodexSidecar — Find your way back to the work",
@@ -41,8 +43,8 @@ export default function CodexSidecarPage() {
           <a href="#how-it-works">How it works</a>
           <a className={styles.navCta} href="https://codexsidecar.teambotics.app/features">Features</a>
           <a href="#in-control">Your data, your call</a>
-          <a className={styles.navCta} href="#demo">
-            See the app <span aria-hidden="true">↗</span>
+          <a className={styles.navCta} href="#download">
+            Download <span aria-hidden="true">↓</span>
           </a>
         </nav>
       </header>
@@ -55,11 +57,11 @@ export default function CodexSidecarPage() {
             Find past sessions, organize local Codex data, and start a real Codex desktop chat from Sidecar.
           </p>
           <div className={styles.heroActions}>
-            <a className={styles.buttonPrimary} href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
-            <a className={styles.textLink} href="#in-control">Built around your control <span aria-hidden="true">→</span></a>
+            <a className={styles.buttonPrimary} href={storeUrl}>Get it from the Microsoft Store <span aria-hidden="true">↗</span></a>
+            <a className={styles.textLink} href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
           </div>
           <div className={styles.heroNote}><span className={styles.localMark}>⌂</span>Browse and organize your Codex data locally.</div>
-          <div className={styles.prototypeNote}>Currently an internal prototype.</div>
+          <div className={styles.prototypeNote}>Free on Windows. No public Linux download yet.</div>
         </div>
         <figure className={`${styles.appShot} ${styles.heroShot}`} id="demo">
           <Image
@@ -140,11 +142,30 @@ export default function CodexSidecarPage() {
         </div>
       </section>
 
+      <section className={styles.howSection} id="download">
+        <div className={styles.sectionHeading}>
+          <div className={styles.eyebrow}>DOWNLOAD</div>
+          <h2>Get CodexSidecar.</h2>
+          <p>Sidecar works with the Codex data already on your device. Chat uses your installed, configured Codex app-server.</p>
+        </div>
+        <div className={styles.downloadGrid}>
+          <article className={styles.featureCard}>
+            <h3>Windows</h3>
+            <p>Install CodexSidecar from the Microsoft Store, then open it from the Start menu. It reads your local Codex folder on your device.</p>
+            <p className={styles.downloadAction}><a className={styles.buttonPrimary} href={storeUrl}>Microsoft Store <span aria-hidden="true">↗</span></a></p>
+          </article>
+          <article className={styles.featureCard}>
+            <h3>Linux</h3>
+            <p>No public Linux download yet. The Debian package in testing is for amd64 and requires system Node.js 22.5 or newer; a download link will appear here when that package is published.</p>
+          </article>
+        </div>
+      </section>
+
       <section className={styles.closing}>
         <div className={styles.closingMark}>C</div>
         <h2>More signal. Less searching.</h2>
-        <p>CodexSidecar is being built and tested for everyday Codex work.</p>
-        <a className={styles.buttonPrimary} href="#top">Back to the top <span aria-hidden="true">↑</span></a>
+        <p>CodexSidecar is available on Windows from the Microsoft Store.</p>
+        <a className={styles.buttonPrimary} href={storeUrl}>Get CodexSidecar <span aria-hidden="true">↗</span></a>
       </section>
 
       <footer className={styles.footer}>
@@ -153,7 +174,7 @@ export default function CodexSidecarPage() {
           <span>codex<span className={styles.brandLight}>sidecar</span></span>
         </a>
         <span>A local-first companion for Codex workflows.</span>
-        <span className={styles.prototypeLabel}>INTERNAL PROTOTYPE</span>
+        <span><a href={privacyUrl}>Privacy</a></span>
       </footer>
     </main>
   );
