@@ -20,6 +20,18 @@ export function middleware(request: NextRequest) {
 
   const pathname = request.nextUrl.pathname;
 
+  // Next.js only honours favicon.ico at the app root, so the TeamBotics
+  // handshake is emitted on every route. On the CodexSidecar host, answer
+  // that URL with the product icon; every other host keeps the root file.
+  if (pathname === "/favicon.ico") {
+    if (subdomain === "codexsidecar") {
+      const url = request.nextUrl.clone();
+      url.pathname = "/codexsidecar/favicon.ico";
+      return NextResponse.rewrite(url);
+    }
+    return NextResponse.next();
+  }
+
   // Serve the standalone Muse proposal page and its audio assets from public/muse.
   // The HTML is rewritten at the host root, so its relative `assets/...` URLs
   // arrive at `/assets/...` and need the same host-scoped prefix.
@@ -77,6 +89,6 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!api|_next/static|_next/image|favicon.ico|icon.png|apple-icon.png|opengraph-image|robots.txt|sitemap.xml).*)",
+    "/((?!api|_next/static|_next/image|icon.png|apple-icon.png|opengraph-image|robots.txt|sitemap.xml).*)",
   ],
 };

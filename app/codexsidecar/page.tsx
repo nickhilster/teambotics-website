@@ -5,6 +5,8 @@ import styles from "./page.module.css";
 const pageUrl = "https://codexsidecar.teambotics.app/";
 const storeUrl = "https://apps.microsoft.com/detail/9N6CLCF1STVL";
 const privacyUrl = "https://www.teambotics.app/privacy/codexsidecar";
+const linuxReleaseUrl = "https://github.com/Teambotics-Inc/codexsidecar-releases/releases/tag/v0.1.0";
+const linuxDebUrl = "https://github.com/Teambotics-Inc/codexsidecar-releases/releases/download/v0.1.0/codexsidecar_0.1.0_amd64.deb";
 
 export const metadata: Metadata = {
   title: "CodexSidecar — Find your way back to the work",
@@ -34,7 +36,7 @@ export default function CodexSidecarPage() {
     <main className={styles.site} id="top">
       <header className={styles.header}>
         <a className={styles.brand} href="#top" aria-label="CodexSidecar home">
-          <span className={styles.brandMark}>C</span>
+          <Image className={styles.brandMark} src="/codexsidecar/sidecar-icon.svg" alt="" width={33} height={33} />
           <span>
             codex<span className={styles.brandLight}>sidecar</span>
           </span>
@@ -61,7 +63,7 @@ export default function CodexSidecarPage() {
             <a className={styles.textLink} href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
           </div>
           <div className={styles.heroNote}><span className={styles.localMark}>⌂</span>Browse and organize your Codex data locally.</div>
-          <div className={styles.prototypeNote}>Free on Windows. No public Linux download yet.</div>
+          <div className={styles.prototypeNote}>Free on Windows and Linux.</div>
         </div>
         <figure className={`${styles.appShot} ${styles.heroShot}`} id="demo">
           <Image
@@ -156,21 +158,23 @@ export default function CodexSidecarPage() {
           </article>
           <article className={styles.featureCard}>
             <h3>Linux</h3>
-            <p>No public Linux download yet. The Debian package in testing is for amd64 and requires system Node.js 22.5 or newer; a download link will appear here when that package is published.</p>
+            <p>Version 0.1.0 for Ubuntu 24.04+ / Debian 13, amd64. Requires system Node.js 22.5 or newer and your installed, configured Codex. Install with <code>sudo apt install ./codexsidecar_0.1.0_amd64.deb</code> — a direct package, with no auto-update.</p>
+            <p className={styles.downloadAction}><a className={styles.buttonPrimary} href={linuxDebUrl}>Download .deb <span aria-hidden="true">↓</span></a></p>
+            <p className={styles.downloadAction}><a className={styles.textLink} href={linuxReleaseUrl}>Release notes and SHA-256 <span aria-hidden="true">↗</span></a></p>
           </article>
         </div>
       </section>
 
       <section className={styles.closing}>
-        <div className={styles.closingMark}>C</div>
+        <Image className={styles.closingMark} src="/codexsidecar/sidecar-icon.svg" alt="" width={38} height={38} />
         <h2>More signal. Less searching.</h2>
-        <p>CodexSidecar is available on Windows from the Microsoft Store.</p>
-        <a className={styles.buttonPrimary} href={storeUrl}>Get CodexSidecar <span aria-hidden="true">↗</span></a>
+        <p>CodexSidecar is available on Windows and Linux.</p>
+        <a className={styles.buttonPrimary} href="#download">Get CodexSidecar <span aria-hidden="true">↓</span></a>
       </section>
 
       <footer className={styles.footer}>
         <a className={styles.brand} href="https://www.teambotics.app" aria-label="Teambotics home">
-          <span className={styles.brandMark}>C</span>
+          <Image className={styles.brandMark} src="/codexsidecar/sidecar-icon.svg" alt="" width={33} height={33} />
           <span>codex<span className={styles.brandLight}>sidecar</span></span>
         </a>
         <span>A local-first companion for Codex workflows.</span>

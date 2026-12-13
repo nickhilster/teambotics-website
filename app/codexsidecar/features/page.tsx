@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import base from "../page.module.css";
 import styles from "./features.module.css";
 
@@ -14,14 +15,14 @@ export default function CodexSidecarFeaturesPage() {
 
   <a className={styles.skip} href="#main">Skip to content</a>
   <header className={base.header}>
-    <a className={base.brand} href="https://codexsidecar.teambotics.app/" aria-label="CodexSidecar home"><span className={base.brandMark} aria-hidden="true">C</span><span>codex<span className={base.brandLight}>sidecar</span></span></a>
+    <a className={base.brand} href="https://codexsidecar.teambotics.app/" aria-label="CodexSidecar home"><Image className={base.brandMark} src="/codexsidecar/sidecar-icon.svg" alt="" width={33} height={33} /><span>codex<span className={base.brandLight}>sidecar</span></span></a>
     <nav className={styles.pageNav} aria-label="Main navigation"><a className={base.navCta} href="https://codexsidecar.teambotics.app/">Home</a><a className={styles.current} href="https://codexsidecar.teambotics.app/features" aria-current="page">Features</a></nav>
   </header>
   <main id="main">
     <section className={`${styles.featuresIntro} ${styles.wrap}`} aria-labelledby="page-heading">
-      <p className={styles.status}>Available on Windows</p>
+      <p className={styles.status}>Available on Windows and Linux</p>
       <h1 id="page-heading">Find the work. Keep the context.</h1>
-      <p>Browse and organize your Codex data locally, or start a real Codex desktop chat from Sidecar. CodexSidecar is available on Windows from the Microsoft Store. No public Linux download yet.</p>
+      <p>Browse and organize your Codex data locally, or start a real Codex desktop chat from Sidecar. CodexSidecar is available on Windows from the Microsoft Store, and on Linux as a Debian package for Ubuntu 24.04+ / Debian 13.</p>
       <div className={base.heroActions}><a className={base.buttonPrimary} href="https://apps.microsoft.com/detail/9N6CLCF1STVL">Get it from the Microsoft Store</a><a className={base.textLink} href="#preview">Explore the features</a></div>
     </section>
     <section className={`${base.howSection} ${styles.wrap}`} id="preview" aria-labelledby="preview-heading">
@@ -78,7 +79,7 @@ export default function CodexSidecarFeaturesPage() {
       <a className={base.buttonPrimary} href="https://codexsidecar.teambotics.app/">Back to CodexSidecar</a>
     </section>
   </main>
-  <footer className={`${base.footer} ${styles.siteFooter}`}><a className={base.brand} href="https://codexsidecar.teambotics.app/"><span className={base.brandMark} aria-hidden="true">C</span>codexsidecar</a><span>A local-first companion for Codex workflows.</span><span><a href="https://www.teambotics.app/privacy/codexsidecar">Privacy</a></span></footer>
+  <footer className={`${base.footer} ${styles.siteFooter}`}><a className={base.brand} href="https://codexsidecar.teambotics.app/"><Image className={base.brandMark} src="/codexsidecar/sidecar-icon.svg" alt="" width={33} height={33} />codexsidecar</a><span>A local-first companion for Codex workflows.</span><span><a href="https://www.teambotics.app/privacy/codexsidecar">Privacy</a></span></footer>
     </div>
   );
 }
