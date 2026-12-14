@@ -528,77 +528,77 @@ export const productCaseStudies: ProductCaseStudy[] = [
   },
   {
     "slug": "recruiterbuddy",
-    "name": "RecruiterBuddy",
-    "title": "Candidate Research and Briefing",
-    "label": "Live Product",
-    "stage": "Live Product",
+    "name": "RecruiterBuddy by Teambotics",
+    "title": "Open Candidate Research Protocol",
+    "label": "Open Protocol",
+    "stage": "v0.1.0",
     "status": "live",
-    "statusLabel": "LIVE PRODUCT",
+    "statusLabel": "OPEN PROTOCOL",
     "market": "Talent / Recruiting Workflows / Hiring Preparation",
-    "tagline": "A recruiter-side candidate intelligence brief for profile research, claim verification, dossier review, and role-fit analysis.",
-    "description": "RecruiterBuddy is a candidate research and briefing product that helps recruiters prepare faster before the first conversation.",
-    "summary": "RecruiterBuddy turns scattered candidate signals into a structured briefing so recruiters can move faster, ask sharper questions, and align teams with less manual research.",
-    "heroSummary": "Know your candidate before the first call.",
-    "impact": "Fills the gap between scattered candidate signals and the structured briefing recruiters need before a first conversation — making preparation faster, team alignment easier, and hiring judgment sharper.",
+    "tagline": "An open, agent-agnostic protocol for evidence-backed candidate research — for any recruiter, with any AI agent.",
+    "description": "RecruiterBuddy is an open protocol, not an application or recruitment platform. There is nothing to install, no account, and no server.",
+    "summary": "Start from what the candidate provided, separate the resume into individual claims, check what public professional evidence actually supports, and review a source-linked brief showing what is supported, unclear, or missing.",
+    "heroSummary": "Better research. Better conversations.",
+    "impact": "Formalizes the research recruiters already do before the first call, with evidence before narrative, explicit limits, and a human making every employment decision.",
     "tags": [
-      "Recruiting",
-      "Candidate Intelligence",
-      "Hiring Preparation"
+      "Open Protocol",
+      "Candidate Research",
+      "Human Decision"
     ],
     "techStack": [
-      "LinkedIn Integration",
-      "Structured Research Workflow",
-      "PDF Export",
-      "Role-Fit Analysis"
+      "Any AI Agent",
+      "Markdown Protocol",
+      "Evidence Ledger",
+      "MIT License"
     ],
     "aiCapabilities": [
-      "Profile parsing and claim verification",
-      "Digital footprint synthesis",
-      "Role-fit gap analysis",
-      "Structured briefing generation"
+      "Claim atomization",
+      "Public professional evidence research",
+      "Job-description evidence matrix",
+      "Gap-based interview questions"
     ],
     "focusPoints": [
       {
-        "label": "The Problem",
-        "value": "Recruiters jump between LinkedIn, resumes, portfolios, GitHub, articles, search results, and internal notes before a first conversation. The research is scattered, the format is inconsistent, and the time cost compounds across every role."
+        "label": "Copy",
+        "value": "Copy the RecruiterBuddy prompt into the AI agent you already use. The repository is the method and the agent instructions that run it."
       },
       {
-        "label": "The Workflow",
-        "value": "RecruiterBuddy moves through profile parsing, surface scan, claim verification, digital-depth review, consistency checks, absence analysis, and synthesis — then packages the output into a two-minute briefing note."
+        "label": "Provide",
+        "value": "Provide the job description and candidate material you already have. Research without a role becomes general surveillance of a person, which this protocol does not do."
       },
       {
-        "label": "The Standard",
-        "value": "Signals are surfaced as verified, plausible, unverifiable, or contradictory — so recruiters know what to probe rather than assuming fit. Uncertainty is made explicit, not hidden."
+        "label": "Review",
+        "value": "Review the evidence ledger, brief, evidence matrix, and interview questions tied to gaps. Identity ambiguity is a stop rule, not a judgment call."
       }
     ],
     "proofPoints": [
-      "Turns scattered candidate signals into a structured briefing note, dossier, and role-fit analysis in minutes.",
-      "Separates verified, plausible, unverifiable, and contradictory signals so recruiters know exactly what to probe.",
-      "Speeds up hiring-team alignment before screens, hiring-manager calls, and final-round discussions.",
-      "Designed for preparation and alignment support — not automated hiring decisions."
+      "One verdict per claim: Supported, Partially supported, Self-reported only, No external evidence found, or Contradicted.",
+      "No numeric candidate score, ranking, automated rejection, or hire / no-hire recommendation.",
+      "Job-relevant professional evidence only; protected characteristics are never inferred or used.",
+      "Candidates get a correction path, and limits appear on the face of the brief."
     ],
     "detailSections": [
       {
-        "title": "Briefing Note",
-        "body": "A two-minute briefing with candidate summary, standout signal, probe areas, and suggested first-call questions — generated from structured research rather than manual review."
+        "title": "Evidence Ledger",
+        "body": "Every material claim as stated, with hyperlinks to sources actually read, the date read, and sources grouped by independence."
       },
       {
-        "title": "Dossier",
-        "body": "A full candidate timeline, skills inventory, online presence review, claim verification, and flags — organized into one reference document the hiring team can share and annotate."
+        "title": "Evidence Matrix",
+        "body": "Each stated requirement mapped to evidence found, candidate-claimed only, no evidence found, or contradicted evidence. No percentages and no fit score."
       },
       {
-        "title": "Fit Analysis",
-        "body": "A role-fit assessment covering alignment, candidate reality, AI-world fit, identified gaps, dealbreaker risk, and a bottom-line recommendation — structured for hiring-team review."
+        "title": "Questions Worth Asking",
+        "body": "Every interview question is tied to a specific claim, gap, discrepancy, or unresolved lead. Discrepancies become questions, not accusations."
       },
       {
-        "title": "Trust Posture",
-        "body": "RecruiterBuddy is a preparation and alignment tool. It surfaces what is known, what is plausible, and what needs a direct question — keeping human judgment responsible for the final hiring decision."
+        "title": "Human Authority",
+        "body": "The protocol produces an evidence brief. A named human makes every employment decision and must be able to explain it without pointing at the agent."
       }
     ],
-    "externalUrl": "https://www.teambotics.app/#contact",
-    "externalLabel": "Request demo",
-    "supportUrl": "mailto:hello@teambotics.app?subject=RecruiterBuddy",
-    "supportLabel": "Discuss RecruiterBuddy"
+    "externalUrl": "https://github.com/nickhilster/RecruiterBuddy",
+    "externalLabel": "Read the canonical protocol",
+    "supportUrl": "https://github.com/nickhilster/RecruiterBuddy/blob/main/docs/STANDARD.md",
+    "supportLabel": "Read the Standard"
   }
 ];
 

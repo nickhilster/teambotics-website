@@ -124,6 +124,7 @@ const evidence = {
       { name: "LTB Buddy", status: "Public beta", detail: "**Guided Ontario tenant intake and filing support.**", href: "https://ltbbuddy.ca/" },
       { name: "RyFine", status: "Live product", detail: "A clearer workflow for **writing and refining AI instructions.**", href: "https://ryfine.app/" },
       { name: "Code2Motion", status: "Early access", detail: "Explore PlayRoom and ToyMaker for **browser-native creative experiences.**", href: "https://code2motion.app/" },
+      { name: "RecruiterBuddy by Teambotics", status: "Open protocol", detail: "**Better research. Better conversations.** Evidence-backed candidate research with any AI agent — no score, no ranking, a human decides.", href: "/products/recruiterbuddy" },
     ],
     prototypes: [
       { name: "RBH Marketer Agent", status: "Submitted prototype", detail: "A campaign-drafting concept built after Nikhil’s RBH role and submitted to RBH. **Drafts require human compliance review.**", href: "/case-studies/marketing-prototype" },
@@ -139,6 +140,7 @@ const evidence = {
       { name: "LTB Buddy", status: "Bêta publique", detail: "**Accompagnement des locataires ontariens pour l’accueil et les demandes au Tribunal.**", href: "https://ltbbuddy.ca/" },
       { name: "RyFine", status: "Produit en ligne", detail: "Un processus plus clair pour **rédiger et améliorer les instructions destinées à l’IA.**", href: "https://ryfine.app/" },
       { name: "Code2Motion", status: "Accès anticipé", detail: "Explorer PlayRoom et ToyMaker pour **des expériences créatives natives du navigateur.**", href: "https://code2motion.app/" },
+      { name: "RecruiterBuddy by Teambotics", status: "Protocole ouvert", detail: "**Une meilleure recherche. De meilleures conversations.** Recherche fondee sur des preuves, sans note ni classement.", href: "/fr-CA/products/recruiterbuddy" },
     ],
     prototypes: [
       { name: "RBH Marketer Agent", status: "Prototype soumis", detail: "Un concept de rédaction de campagnes créé après le poste de Nikhil chez RBH et soumis à RBH. **Les brouillons exigent une révision humaine de conformité.**", href: "/case-studies/marketing-prototype" },
@@ -154,6 +156,7 @@ const evidence = {
       { name: "LTB Buddy", status: "Beta pública", detail: "**Orientación para inquilinos de Ontario sobre admisión y solicitudes al tribunal.**", href: "https://ltbbuddy.ca/" },
       { name: "RyFine", status: "Producto disponible", detail: "Un proceso más claro para **escribir y mejorar instrucciones para IA.**", href: "https://ryfine.app/" },
       { name: "Code2Motion", status: "Acceso anticipado", detail: "Explora PlayRoom y ToyMaker para **experiencias creativas nativas del navegador.**", href: "https://code2motion.app/" },
+      { name: "RecruiterBuddy by Teambotics", status: "Protocolo abierto", detail: "**Mejor investigacion. Mejores conversaciones.** Investigacion con evidencia, sin puntuacion ni clasificacion.", href: "/es-419/products/recruiterbuddy" },
     ],
     prototypes: [
       { name: "RBH Marketer Agent", status: "Prototipo presentado", detail: "Un concepto de redacción de campañas creado después del empleo de Nikhil en RBH y presentado a RBH. **Los borradores requieren revisión humana de cumplimiento.**", href: "/case-studies/marketing-prototype" },

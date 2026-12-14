@@ -110,9 +110,19 @@ export const productFlowAnchors: Record<string, LocalizedProductAnchors> = {
   },
   recruiterbuddy: {
     en: {
-      tagline: "profile research, claim verification, dossier review, and role-fit analysis",
-      summary: "move faster, ask sharper questions, and align teams with less manual research",
-      focusPoint: "Signals are surfaced as verified, plausible, unverifiable, or contradictory",
+      tagline: "evidence-backed candidate research",
+      summary: "check what public professional evidence actually supports",
+      focusPoint: "Identity ambiguity is a stop rule, not a judgment call",
+    },
+    "fr-CA": {
+      tagline: "recherche sur les candidatures fondee sur des preuves",
+      summary: "verifiez ce que les preuves professionnelles publiques soutiennent reellement",
+      focusPoint: "L'ambiguite d'identite est une regle d'arret",
+    },
+    "es-419": {
+      tagline: "investigar candidaturas con evidencia",
+      summary: "comprueba lo que realmente respalda la evidencia profesional publica",
+      focusPoint: "La ambiguedad de identidad es una regla de parada",
     },
   },
 };

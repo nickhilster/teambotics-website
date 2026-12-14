@@ -1,7 +1,7 @@
 import type { TranslationMeta } from "@/lib/i18n/types";
 
 export const productTranslationsMeta: TranslationMeta = {
-  "sourceHash": "c46c64a15218e8e7aa581cc319936295c62fc442a4e5757eacc6d0ebd2ce21c7",
-  "generatedAt": "2026-06-13T20:00:00.000Z",
+  "sourceHash": "9e752844f3ca448dccffd290eec17e2eccf325a8ee4aba1b45f1a554b89fb362",
+  "generatedAt": "2026-12-14T14:48:34.870Z",
   "generator": "sync-translations"
 } as const;

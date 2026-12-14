@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProductCaseStudyContent } from "@/components/products/ProductCaseStudyContent";
+import { RecruiterBuddyContent } from "@/components/products/RecruiterBuddyContent";
 import { getProductBySlug, productCaseStudies } from "@/lib/products";
 import { siteConfig } from "@/lib/config";
 
@@ -41,6 +42,6 @@ export default async function ProductCaseStudyPage({ params }: ProductPageProps)
     notFound();
   }
 
-  return <ProductCaseStudyContent slug={product.slug} />;
+  return product.slug === "recruiterbuddy" ? <RecruiterBuddyContent /> : <ProductCaseStudyContent slug={product.slug} />;
 }
 

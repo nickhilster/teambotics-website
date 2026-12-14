@@ -365,5 +365,74 @@ export const productTranslationsFrCA: Record<string, GeneratedProductTranslation
     "externalLabel": "Open Product",
     "supportLabel": "Discuss MDownManager",
     "ctaLabel": "Read case study"
+  },
+  "recruiterbuddy": {
+    "title": "Protocole ouvert de recherche sur les candidatures",
+    "label": "Protocole ouvert",
+    "stage": "v0.1.0",
+    "statusLabel": "PROTOCOLE OUVERT",
+    "market": "Talents / Recrutement / Preparation des entretiens",
+    "tagline": "Un protocole ouvert, independant de l'agent, pour une recherche sur les candidatures fondee sur des preuves — pour tout recruteur, avec tout agent d'IA.",
+    "description": "RecruiterBuddy est un protocole ouvert, pas une application ni une plateforme de recrutement. Rien a installer, aucun compte et aucun serveur.",
+    "summary": "Partez de ce que la personne candidate a fourni, separez le CV en affirmations individuelles, verifiez ce que les preuves professionnelles publiques soutiennent reellement, puis examinez un dossier lie aux sources.",
+    "heroSummary": "Une meilleure recherche. De meilleures conversations.",
+    "impact": "Formalise la recherche deja faite avant le premier appel, avec les preuves avant le recit, des limites explicites et une personne humaine pour chaque decision d'emploi.",
+    "tags": [
+      "Protocole ouvert",
+      "Recherche sur les candidatures",
+      "Decision humaine"
+    ],
+    "techStack": [
+      "Tout agent d'IA",
+      "Protocole Markdown",
+      "Registre des preuves",
+      "Licence MIT"
+    ],
+    "aiCapabilities": [
+      "Separation des affirmations",
+      "Recherche de preuves professionnelles publiques",
+      "Matrice de preuves du poste",
+      "Questions liees aux lacunes"
+    ],
+    "focusPoints": [
+      {
+        "label": "Copier",
+        "value": "Copiez l'invite RecruiterBuddy dans l'agent d'IA que vous utilisez deja. Le depot contient la methode et les instructions qui l'executent."
+      },
+      {
+        "label": "Fournir",
+        "value": "Fournissez la description du poste et les documents de candidature que vous avez deja. Une recherche sans poste devient une surveillance generale, ce que ce protocole ne fait pas."
+      },
+      {
+        "label": "Examiner",
+        "value": "Examinez le registre des preuves, le dossier, la matrice et les questions liees aux lacunes. L'ambiguite d'identite est une regle d'arret, pas une question de jugement."
+      }
+    ],
+    "proofPoints": [
+      "Un verdict par affirmation : Soutenue, Partiellement soutenue, Autodeclaree seulement, Aucune preuve externe trouvee ou Contredite.",
+      "Aucune note numerique, aucun classement, aucun rejet automatise et aucune recommandation d'embauche.",
+      "Preuves professionnelles pertinentes seulement; les caracteristiques protegees ne sont jamais deduites ni utilisees.",
+      "Les personnes candidates disposent d'un moyen de correction et les limites figurent dans le dossier."
+    ],
+    "detailSections": [
+      {
+        "title": "Registre des preuves",
+        "body": "Chaque affirmation importante telle qu'elle est enoncee, avec des liens vers les sources reellement lues, la date de lecture et les sources regroupees par independance."
+      },
+      {
+        "title": "Matrice de preuves",
+        "body": "Chaque exigence enoncee est reliee a une preuve trouvee, autodeclaree, absente ou contredite. Aucun pourcentage et aucune note d'adequation."
+      },
+      {
+        "title": "Questions a poser",
+        "body": "Chaque question est liee a une affirmation, une lacune, un ecart ou une piste non resolue. Les ecarts deviennent des questions, pas des accusations."
+      },
+      {
+        "title": "Autorite humaine",
+        "body": "Le protocole produit un dossier de preuves. Une personne humaine nommee prend chaque decision d'emploi et doit pouvoir l'expliquer sans invoquer l'agent."
+      }
+    ],
+    "externalLabel": "Lire le protocole canonique",
+    "supportLabel": "Lire la norme"
   }
 } as const;

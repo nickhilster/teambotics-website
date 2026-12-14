@@ -365,5 +365,74 @@ export const productTranslationsEs419: Record<string, GeneratedProductTranslatio
     "externalLabel": "Open Product",
     "supportLabel": "Discuss MDownManager",
     "ctaLabel": "Read case study"
+  },
+  "recruiterbuddy": {
+    "title": "Protocolo abierto de investigacion de candidaturas",
+    "label": "Protocolo abierto",
+    "stage": "v0.1.0",
+    "statusLabel": "PROTOCOLO ABIERTO",
+    "market": "Talento / Reclutamiento / Preparacion de entrevistas",
+    "tagline": "Un protocolo abierto, independiente del agente, para investigar candidaturas con evidencia — para cualquier persona reclutadora, con cualquier agente de IA.",
+    "description": "RecruiterBuddy es un protocolo abierto, no una aplicacion ni una plataforma de reclutamiento. No hay nada que instalar, ni cuenta, ni servidor.",
+    "summary": "Parte de lo que proporciono la persona candidata, separa el curriculum en afirmaciones individuales, comprueba lo que realmente respalda la evidencia profesional publica y revisa un informe vinculado a las fuentes.",
+    "heroSummary": "Mejor investigacion. Mejores conversaciones.",
+    "impact": "Formaliza la investigacion que ya se hace antes de la primera llamada, con evidencia antes que narrativa, limites explicitos y una persona humana en cada decision laboral.",
+    "tags": [
+      "Protocolo abierto",
+      "Investigacion de candidaturas",
+      "Decision humana"
+    ],
+    "techStack": [
+      "Cualquier agente de IA",
+      "Protocolo Markdown",
+      "Registro de evidencia",
+      "Licencia MIT"
+    ],
+    "aiCapabilities": [
+      "Separacion de afirmaciones",
+      "Investigacion de evidencia profesional publica",
+      "Matriz de evidencia del puesto",
+      "Preguntas vinculadas a brechas"
+    ],
+    "focusPoints": [
+      {
+        "label": "Copiar",
+        "value": "Copia el prompt de RecruiterBuddy en el agente de IA que ya usas. El repositorio contiene el metodo y las instrucciones que lo ejecutan."
+      },
+      {
+        "label": "Proporcionar",
+        "value": "Proporciona la descripcion del puesto y el material de la candidatura que ya tienes. Investigar sin un puesto se convierte en vigilancia general, algo que este protocolo no hace."
+      },
+      {
+        "label": "Revisar",
+        "value": "Revisa el registro de evidencia, el informe, la matriz y las preguntas vinculadas a brechas. La ambiguedad de identidad es una regla de parada, no una cuestion de criterio."
+      }
+    ],
+    "proofPoints": [
+      "Un veredicto por afirmacion: Respaldada, Parcialmente respaldada, Solo autodeclarada, Sin evidencia externa o Contradicha.",
+      "Sin puntuacion numerica, clasificacion, rechazo automatizado ni recomendacion de contratacion.",
+      "Solo evidencia profesional relevante; nunca se infieren ni usan caracteristicas protegidas.",
+      "Las personas candidatas tienen una via de correccion y los limites aparecen en el informe."
+    ],
+    "detailSections": [
+      {
+        "title": "Registro de evidencia",
+        "body": "Cada afirmacion importante tal como fue expresada, con enlaces a fuentes realmente leidas, la fecha de lectura y fuentes agrupadas por independencia."
+      },
+      {
+        "title": "Matriz de evidencia",
+        "body": "Cada requisito expresado se vincula a evidencia encontrada, solo autodeclarada, ausente o contradicha. Sin porcentajes ni puntuacion de ajuste."
+      },
+      {
+        "title": "Preguntas que vale la pena hacer",
+        "body": "Cada pregunta se vincula a una afirmacion, brecha, discrepancia o pista sin resolver. Las discrepancias se convierten en preguntas, no en acusaciones."
+      },
+      {
+        "title": "Autoridad humana",
+        "body": "El protocolo produce un informe de evidencia. Una persona humana identificada toma cada decision laboral y debe poder explicarla sin senalar al agente."
+      }
+    ],
+    "externalLabel": "Leer el protocolo canonico",
+    "supportLabel": "Leer el estandar"
   }
 } as const;

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProductCaseStudyContent } from "@/components/products/ProductCaseStudyContent";
+import { RecruiterBuddyContent } from "@/components/products/RecruiterBuddyContent";
 import { siteConfig } from "@/lib/config";
 import { getLocalizedProductBySlug } from "@/lib/localizedProducts";
 import { getProductBySlug, productCaseStudies } from "@/lib/products";
@@ -57,5 +58,5 @@ export default async function LocalizedProductCaseStudyPage({ params }: Localize
     notFound();
   }
 
-  return <ProductCaseStudyContent slug={product.slug} />;
+  return product.slug === "recruiterbuddy" ? <RecruiterBuddyContent /> : <ProductCaseStudyContent slug={product.slug} />;
 }
