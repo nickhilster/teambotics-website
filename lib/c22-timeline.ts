@@ -24,7 +24,7 @@ export interface C22Entry {
 export const c22Status = {
   headline: "Not law yet — House adopts the motion on the Senate amendments",
   body: "Bill C-22 passed third reading in the Senate as amended on December 3 and returned to the House of Commons. On December 9, the House adopted the Minister of Public Safety's motion respecting the Senate amendments — the motion described in the December 4 entry below. LEGISinfo records December 9 as concurrence in the motion respecting Senate amendments, and it does not show Royal Assent. The Senate must now decide whether to accept the House's position. Until both chambers agree on the exact same text and Royal Assent is given, none of it is in force — nothing in this bill is the law today.",
-  lastChecked: "December 10, 2026",
+  lastChecked: "December 14, 2026",
   sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
   sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
 };
@@ -36,6 +36,14 @@ export const c22NextSteps: string[] = [
 ];
 
 export const c22Entries: C22Entry[] = [
+  {
+    date: "2026-12-14",
+    dateLabel: "December 14, 2026",
+    title: "Windscribe says it is leaving Canada as its home base",
+    body: "Windscribe's warrant canary, valid as of December 14, 2026, says the Canada-headquartered privacy company is leaving Canada as its home base and moving out of this jurisdiction entirely. It says Bill C-22 could force it to start logging data it was built never to keep and make it illegal to tell users, and it also points to a possible future expansion of Bill C-34's ID-check regime. The page does not name a new country or a move date. It says forcing Windscribe to log would still take a new regulation covering VPNs or a government order aimed at Windscribe specifically, and that it will not log users under C-22.",
+    sourceLabel: "Windscribe — Warrant Canary (valid as of Dec 14, 2026)",
+    sourceUrl: "https://windscribe.com/canary",
+  },
   {
     date: "2026-12-09",
     dateLabel: "December 9, 2026",
