@@ -22,20 +22,27 @@ export interface C22Entry {
 }
 
 export const c22Status = {
-  headline: "Not law yet — House adopts the motion on the Senate amendments",
-  body: "Bill C-22 passed third reading in the Senate as amended on December 3 and returned to the House of Commons. On December 9, the House adopted the Minister of Public Safety's motion respecting the Senate amendments — the motion described in the December 4 entry below. LEGISinfo records December 9 as concurrence in the motion respecting Senate amendments, and it does not show Royal Assent. The Senate must now decide whether to accept the House's position. Until both chambers agree on the exact same text and Royal Assent is given, none of it is in force — nothing in this bill is the law today.",
-  lastChecked: "December 14, 2026",
+  headline: "Not law yet — Senate does not insist on its amendments",
+  body: "Bill C-22 passed third reading in the Senate as amended on December 3 and returned to the House of Commons. LEGISinfo records concurrence in the motion respecting Senate amendments and a message sent to the Senate on December 9, then consideration of House of Commons amendments on December 14, with the Senate not insisting on its amendment(s). LEGISinfo does not show Royal Assent, so the bill is not law yet and nothing in it is in force today.",
+  lastChecked: "December 15, 2026",
   sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
   sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
 };
 
 export const c22NextSteps: string[] = [
-  "The Senate considers the House's position on its amendments and decides whether to accept it or insist on its own amendments.",
-  "The House of Commons stands adjourned until January 25, 2027, so any further House step would wait until it sits again.",
-  "Once both chambers agree on the exact same text, the bill receives Royal Assent and becomes law. Part 1 would then take effect 180 days later.",
+  "Watch LEGISinfo for Royal Assent; it was not shown as of December 15, 2026.",
+  "If Royal Assent is given, the bill becomes law. Part 1 would then take effect 180 days later.",
 ];
 
 export const c22Entries: C22Entry[] = [
+  {
+    date: "2026-12-14",
+    dateLabel: "December 14, 2026",
+    title: "Senate accepts the House position and does not insist on its amendments",
+    body: "On December 14, the Senate considered the House of Commons message of December 9 on Bill C-22. The Senate agreed to the House amendment to Senate amendment 4(d)(i), did not insist on the Senate amendments with which the House had disagreed, and ordered a message sent to the House accordingly; the motion was agreed to on division. The House wording for 4(d)(i) says the Minister may make an order only if satisfied that the order is \"necessary and proportional in the circumstances\", taking into account the factors that follow in the provision. The amendments the Senate did not insist on included amendment 3, the proposed annual report on subscriber-information orders; amendment 4(a)(ii), an interpretive provision concerning the circumvention, removal or weakening of electronic protections; and amendments that would have required every obligation resulting from a regulation or an order to be analyzed individually.",
+    sourceLabel: "Senate of Canada — Debates, Issue 114 (Dec 14, 2026)",
+    sourceUrl: "https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e?language=e",
+  },
   {
     date: "2026-12-14",
     dateLabel: "December 14, 2026",
