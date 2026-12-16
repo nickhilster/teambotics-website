@@ -32,6 +32,9 @@ export const metadata: Metadata = {
     "narrative intelligence",
     "workflow automation",
   ],
+  other: {
+    "business-profile-verification": "xSzNPlofIO1ZVQC2-oGBSvkQuuTfi_-j5T83Gaslwd0",
+  },
   openGraph: {
     title: siteConfig.name,
     description: siteConfig.description,
