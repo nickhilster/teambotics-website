@@ -26,3 +26,7 @@ test("privacy page has no axe violations", async ({ page }) => {
 test("terms page has no axe violations", async ({ page }) => {
   await expectNoAccessibilityViolations(page, "/terms");
 });
+
+test("product tracker page has no axe violations", async ({ page }) => {
+  await expectNoAccessibilityViolations(page, "/product-tracker");
+});

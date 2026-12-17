@@ -52,7 +52,7 @@ export function Header() {
   // dark variant, so they hide the theme toggle like the landing does.
   const isEditorialPage =
     isHome ||
-    ["/about", "/privacy", "/terms", "/land-acknowledgment", "/everythings-computer", "/principles"].some(
+    ["/about", "/privacy", "/terms", "/land-acknowledgment", "/everythings-computer", "/principles", "/product-tracker"].some(
       (route) => basePath === route || basePath === `${route}/`,
     );
   const contactHref = withLocalePath(locale, "/#contact");

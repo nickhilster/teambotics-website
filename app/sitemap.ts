@@ -20,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
     },
     {
+      url: siteConfig.url + "/product-tracker",
+      changeFrequency: "weekly",
+      priority: 0.8,
+      lastModified,
+    },
+    {
       url: siteConfig.url + "/c22",
       changeFrequency: "daily",
       priority: 0.7,

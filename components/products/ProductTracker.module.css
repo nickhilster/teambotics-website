@@ -1,0 +1,246 @@
+.page {
+  --pt-ink: #193127;
+  --pt-muted: #4d6256;
+  --pt-line: #c9d3c7;
+  --pt-paper: #f2f3ec;
+  --pt-cream: #fbfaf5;
+  color: var(--pt-ink);
+  background: var(--pt-cream);
+}
+
+.hero {
+  padding: clamp(84px, 9vw, 140px) 0 clamp(56px, 6vw, 84px);
+  border-bottom: 1px solid var(--pt-line);
+  background: radial-gradient(circle at 85% 15%, #e3e8d8 0, transparent 35%), var(--pt-cream);
+}
+
+.eyebrow {
+  margin: 0 0 26px;
+  color: #4d6256;
+  font: 600 0.72rem/1.45 var(--font-geist-mono), monospace;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  max-width: 1000px;
+  margin: 0;
+  font-size: clamp(3.4rem, 7vw, 7rem);
+  font-weight: 550;
+  line-height: 0.99;
+  letter-spacing: -0.075em;
+  text-wrap: balance;
+}
+
+.lede {
+  max-width: 760px;
+  margin: 34px 0 0;
+  color: var(--pt-muted);
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  line-height: 1.55;
+}
+
+.catalogue {
+  padding: clamp(48px, 6vw, 80px) 0 clamp(84px, 9vw, 140px);
+  background: var(--pt-paper);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 18px;
+}
+
+.control {
+  display: grid;
+  gap: 8px;
+}
+
+.control label {
+  font: 600 0.72rem/1.4 var(--font-geist-mono), monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--pt-muted);
+}
+
+.control input,
+.control select {
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid var(--pt-ink);
+  border-radius: 0;
+  background: var(--pt-cream);
+  color: var(--pt-ink);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.control input {
+  width: min(380px, 100%);
+}
+
+.control select {
+  max-width: 100%;
+}
+
+.clear {
+  min-height: 48px;
+  padding: 10px 4px;
+  border: 0;
+  border-bottom: 1px solid var(--pt-ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--pt-ink);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.page :focus-visible {
+  outline: 2px solid #315642;
+  outline-offset: 3px;
+}
+
+.count {
+  margin: 22px 0 12px;
+  color: var(--pt-muted);
+  font: 600 0.72rem/1.4 var(--font-geist-mono), monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.tableRegion {
+  overflow-x: auto;
+  border: 1px solid var(--pt-line);
+  background: var(--pt-cream);
+}
+
+.table {
+  width: 100%;
+  min-width: 1120px;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.table th,
+.table td {
+  padding: 15px 10px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--pt-line);
+}
+
+.table thead th {
+  border-bottom: 1px solid var(--pt-ink);
+  font: 600 0.68rem/1.4 var(--font-geist-mono), monospace;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pt-muted);
+}
+
+.table tbody tr:last-child th,
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.productName {
+  min-width: 128px;
+  font-size: 1.02rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.description {
+  min-width: 205px;
+  max-width: 265px;
+  color: var(--pt-muted);
+}
+
+.statusTag {
+  display: inline-block;
+  padding: 5px 8px;
+  border: 1px solid #aebdaf;
+  color: #33523d;
+  font: 600 0.66rem/1.35 var(--font-geist-mono), monospace;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.links {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.table a {
+  color: var(--pt-ink);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.table a:hover {
+  color: #315642;
+}
+
+.verified {
+  white-space: nowrap;
+  color: var(--pt-muted);
+}
+
+.empty {
+  margin: 0;
+  padding: 28px 18px;
+  color: var(--pt-muted);
+}
+
+.notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--pt-ink);
+}
+
+.notes p {
+  margin: 0;
+  max-width: 560px;
+  color: var(--pt-muted);
+  line-height: 1.65;
+}
+
+.notes strong {
+  color: var(--pt-ink);
+}
+
+@media (max-width: 700px) {
+  .hero h1 {
+    font-size: clamp(3rem, 13vw, 4.4rem);
+  }
+
+  .controls,
+  .control {
+    width: 100%;
+  }
+
+  .control input,
+  .control select {
+    width: 100%;
+  }
+
+  .notes {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page * {
+    transition: none !important;
+    transform: none !important;
+  }
+}

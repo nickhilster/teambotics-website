@@ -35,6 +35,7 @@ export function Footer() {
           }}
         >
           <Link href="/about">About</Link>
+          <Link href="/product-tracker">Product Tracker</Link>
           <Link href="/land-acknowledgment">Land Acknowledgment</Link>
           <Link href="/privacy">{messages.footer.privacyLabel}</Link>
           <Link href="/terms">{messages.footer.termsLabel}</Link>
