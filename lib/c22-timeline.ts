@@ -22,19 +22,27 @@ export interface C22Entry {
 }
 
 export const c22Status = {
-  headline: "Not law yet — Senate does not insist on its amendments",
-  body: "Bill C-22 passed third reading in the Senate as amended on December 3 and returned to the House of Commons. LEGISinfo records concurrence in the motion respecting Senate amendments and a message sent to the Senate on December 9, then consideration of House of Commons amendments on December 14, with the Senate not insisting on its amendment(s). LEGISinfo does not show Royal Assent, so the bill is not law yet and nothing in it is in force today.",
-  lastChecked: "December 15, 2026",
+  headline: "Now law — Royal Assent on December 16, 2026",
+  body: "LEGISinfo shows Bill C-22 received royal assent on Wednesday, December 16, 2026, as Statutes of Canada 2026, c. 34, so the Lawful Access Act, 2026 is now law. It does not all start at once: the Government of Canada says Part 1, with the exception of section 39, will come into force on the 180th day after Royal Assent — June 14, 2027 — and Part 2 will come into force on a date fixed by the Governor in Council.",
+  lastChecked: "December 17, 2026",
   sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
   sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
 };
 
 export const c22NextSteps: string[] = [
-  "Watch LEGISinfo for Royal Assent; it was not shown as of December 15, 2026.",
-  "If Royal Assent is given, the bill becomes law. Part 1 would then take effect 180 days later.",
+  "Part 1, with the exception of section 39, comes into force on June 14, 2027, the 180th day after Royal Assent.",
+  "Part 2 comes into force on a date fixed by the Governor in Council.",
 ];
 
 export const c22Entries: C22Entry[] = [
+  {
+    date: "2026-12-16",
+    dateLabel: "December 16, 2026",
+    title: "Royal Assent — Bill C-22 is now law",
+    body: "LEGISinfo shows Bill C-22 received royal assent on Wednesday, December 16, 2026, as Statutes of Canada 2026, c. 34. That makes the Lawful Access Act, 2026 law. The last step in LEGISinfo's table of messages between the Senate and the House of Commons before assent was on December 14, when the Senate considered the House of Commons amendments and did not insist on its amendment(s).",
+    sourceLabel: "Parliament of Canada — LEGISinfo, Bill C-22 (45-1)",
+    sourceUrl: "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+  },
   {
     date: "2026-12-14",
     dateLabel: "December 14, 2026",
