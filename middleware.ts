@@ -5,6 +5,7 @@ const subdomainRoutes: Record<string, string> = {
   poko: "/poko",
   symphony: "/symphony",
   codexsidecar: "/codexsidecar",
+  omnibotics: "/omnibotics",
   muse: "/muse",
 };
 
