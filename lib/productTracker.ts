@@ -251,7 +251,7 @@ export const productTrackerEntries: ProductTrackerEntry[] = [
     "access": [],
     "sourceOrDocs": {
       "label": "Method repository",
-      "url": "https://github.com/Teambotics-Inc/claim-checker"
+      "url": "https://github.com/nickhilster/claim-checker"
     },
     "versionLicence": "standard-v1.1 · MIT",
     "lastVerified": "2026-12-17"
@@ -274,7 +274,7 @@ export const productTrackerEntries: ProductTrackerEntry[] = [
     ],
     "sourceOrDocs": {
       "label": "Source",
-      "url": "https://github.com/Teambotics-Inc/StoryTeller"
+      "url": "https://github.com/nickhilster/StoryTeller"
     },
     "versionLicence": "v1.0.0 · MIT",
     "lastVerified": "2026-12-17"
