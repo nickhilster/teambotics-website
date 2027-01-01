@@ -23,6 +23,13 @@ const SITE_DOCUMENTS = {
     description: "How the CodexSidecar desktop app handles your data: local-first, on your device.",
     route: "/privacy/codexsidecar",
   },
+  omniboticsPrivacy: {
+    filePath: "docs/omnibotics-privacy-policy.md",
+    title: "Omnibotics Privacy Policy",
+    eyebrow: "Policy",
+    description: "How the Omnibotics desktop app handles your data: local-first, on your device.",
+    route: "/privacy/omnibotics",
+  },
 } as const;
 
 export type SiteDocumentId = keyof typeof SITE_DOCUMENTS;
